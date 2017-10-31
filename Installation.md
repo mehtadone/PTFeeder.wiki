@@ -18,6 +18,6 @@ __Important!__ Be sure to have you configuration set according to the documentat
 
 Start the program by executing `dotnet profit-trailer-config-gen.dll`
 
----- 
+- Monitor PT Feeder
 
 Now watch the log output, it will tell you a bit about what the program is doing. As soon as you hit Ctrl-C (PC) or CMD+C (macOS) the Program will stop. If you want to keep it running in the background, you can use [Screen] or [tmux]
