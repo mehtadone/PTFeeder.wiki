@@ -1,5 +1,3 @@
-# hostsettings.json
-
 This is one of two basic configuration files for PTF. It contains some basic information:
 
 `TrexPairsLocation`
