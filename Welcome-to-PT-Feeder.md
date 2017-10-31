@@ -11,7 +11,7 @@ PT Feeder is made to help you automatically configure PT depending on the situat
 
 ### Donations Welcome
 
-`* BTC: 1LVtLb6Vo79nyPBp252GSJVDMPToGvjFN6`
-`* DASH: XoQepSjoTEriBV7bLo1bdTVjbdy1AJW11B`
-`* ETH: 0x20A660DB0Abb84f62c532E5881C90e0Ef0e29638`
-`* LTC: LYGuFsyHSYFpmEiW4SKPedt6KsvL2ZqeEW`
+    * BTC: 1LVtLb6Vo79nyPBp252GSJVDMPToGvjFN6
+    * DASH: XoQepSjoTEriBV7bLo1bdTVjbdy1AJW11B
+    * ETH: 0x20A660DB0Abb84f62c532E5881C90e0Ef0e29638
+    * LTC: LYGuFsyHSYFpmEiW4SKPedt6KsvL2ZqeEW
