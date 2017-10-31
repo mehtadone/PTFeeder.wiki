@@ -1,5 +1,4 @@
-# Documentation & Configuration
-PT Feeder (PTF) works on its own but but all it does is feeding an existing PT Bot. It is able to feed one bot instance running on Bittrex and one running on Poloniex at the same time, though it's not needed to run it on both.
+PT Feeder (PTF) is a companion App to the Profit Trailer bot. It is able to feed one bot instance running on Bittrex and one running on Poloniex at the same time, though it's not needed to run it on both.
 
 PTF doesn't need to run in any special directory or within the directory of PT. It just needs to know where the `trading` directory of PT is to copy over the generated configuration.
 
