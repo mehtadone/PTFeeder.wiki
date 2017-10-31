@@ -1,23 +1,21 @@
-# Installation Instructions
-
 PT Feeder runs on all major Operating Systems including but not only Windows, macOS and Linux. 
 
-### Install .Net for your Platform
+#### Install .Net for your Platform
 Install .Net core for your Operating System following the [official Instructions by Microsoft].
 
-### Install PT Feeder
+#### Install PT Feeder
 
 - Extract the zip file containing the PT Feeder package to a directory of your choice. 
 - Make sure profit-trailer-config-gen.dll is executable by setting the system rights accordingly (chmod on macOS/linux)
 
-### Configure PTCG to your needs
+#### Configure PTCG to your needs
 
 __Important!__ Be sure to have you configuration set according to the documentation and your personal needs. *This is on your own responsibility!* The included example configuration is not meant to be running as is.
 
-### Start PT Feeder
+#### Start PT Feeder
 
 Start the program by executing `dotnet profit-trailer-config-gen.dll`
 
-- Monitor PT Feeder
+#### Monitor PT Feeder
 
 Now watch the log output, it will tell you a bit about what the program is doing. As soon as you hit Ctrl-C (PC) or CMD+C (macOS) the Program will stop. If you want to keep it running in the background, you can use [Screen] or [tmux]
