@@ -11,7 +11,7 @@ PT Feeder is made to help you automatically configure PT depending on the situat
 
 ### Donations Welcome
 
-PT Feeder is fee but your donations are more than welcome.
+PT Feeder is free but your donations are more than welcome.
 
     * BTC: 1LVtLb6Vo79nyPBp252GSJVDMPToGvjFN6
     * DASH: XoQepSjoTEriBV7bLo1bdTVjbdy1AJW11B
