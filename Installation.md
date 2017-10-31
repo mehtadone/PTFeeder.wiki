@@ -1,9 +1,9 @@
 PT Feeder runs on all major Operating Systems including but not only Windows, macOS and Linux. 
 
-#### Install .Net for your Platform
+- #### Install .Net for your Platform
 Install .Net core for your Operating System following the [official Instructions by Microsoft].
 
-#### Install PT Feeder
+- #### Install PT Feeder
 
 - Extract the zip file containing the PT Feeder package to a directory of your choice. 
 - Make sure profit-trailer-config-gen.dll is executable by setting the system rights accordingly (chmod on macOS/linux)
