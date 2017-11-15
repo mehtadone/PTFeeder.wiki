@@ -15,7 +15,7 @@ PT Feeder runs on all major Operating Systems including but not only Windows, ma
 
 - #### Start PT Feeder
 
-    Start the program by executing `dotnet pt-feeder.dll`
+    Start the program by executing `dotnet pt-feeder.dll` or use [pm2](http://pm2.keymetrics.io/) to manage the process easily. A .json file to easily integrate it into pm2 is included in the release zip file.
 
 - #### Monitor PT Feeder
 
