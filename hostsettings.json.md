@@ -60,12 +60,6 @@ The BotId and ChatId of your Telegram Bot if you are going to use one. PTF will 
 
 Your Twitter app data if you are using the Twitter sentiment feature.
 
-#### PythonCommand
-
-    "PythonCommand": "/usr/bin/python"
-
-If you want to use the Google Trends feature you need to have Python installed on your OS. Additionally you will need to `pip install pytrends` which PTF will use to query Google for the trends. Put the path to your Python binary here.
-
 ### Section: BoughtPriceOverrides
 
     "BoughtPriceOverrides": [
