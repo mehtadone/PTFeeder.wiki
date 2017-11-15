@@ -1,6 +1,6 @@
 The appsettings.json file is the second file of PTF configuration. It contains all your important tuning values that you wish to act it upon. Be sure to set this all right to your likings.
 
-### General
+### Section: General
 
 The General section of this file sets some basic values that partly get overridden and or mofidied in market or coin related sections later in the file.
 
