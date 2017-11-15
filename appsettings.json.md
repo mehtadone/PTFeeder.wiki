@@ -2,7 +2,7 @@ The appsettings.json file is the second file of PTF configuration. It contains a
 
 ### Section: General
 
-The General section of this file sets some basic values that partly get overridden and or mofidied in market or coin related sections later in the file.
+The General section of this file sets some basic values that partly get overridden and or mofidied in market or coin related sections later in the file. It is worth noting that PT Feeder generates coin specific overrides which in turn makes majority of the ALL_ properties obsolete. Only the ALL properties that not been overriden will have an impact on PT and they can be added in pairs.txt. 
 
 #### BaseCurrency
 
