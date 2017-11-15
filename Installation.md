@@ -6,7 +6,7 @@ PT Feeder runs on all major Operating Systems including but not only Windows, ma
 - #### Install PT Feeder
 
     Extract the zip file containing the PT Feeder package to a directory of your choice. 
-    Make sure profit-trailer-config-gen.dll is executable by setting the system rights accordingly (chmod on macOS/linux)
+    Make sure pt-feeder.dll is executable by setting the system rights accordingly (chmod on macOS/linux)
 
 - #### Configure PT Feeder to your needs
 
@@ -15,7 +15,7 @@ PT Feeder runs on all major Operating Systems including but not only Windows, ma
 
 - #### Start PT Feeder
 
-    Start the program by executing `dotnet profit-trailer-config-gen.dll`
+    Start the program by executing `dotnet pt-feeder.dll`
 
 - #### Monitor PT Feeder
 
