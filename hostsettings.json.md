@@ -1,7 +1,7 @@
 This is one of two basic configuration files for PTF. It contains some basic information:
 
 
-### Section Host
+### Section: Host
 
 The config file is split into sections All these sections are surrounded by curly brackets like this
 
@@ -66,7 +66,7 @@ Your Twitter app data if you are using the Twitter sentiment feature.
 
 If you want to use the Google Trends feature you need to have Python installed on your OS. Additionally you will need to `pip install pytrends` which PTF will use to query Google for the trends. Put the path to your Python binary here.
 
-### Section BoughtPriceOverrides
+### Section: BoughtPriceOverrides
 
     "BoughtPriceOverrides": [
       {
