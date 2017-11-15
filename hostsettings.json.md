@@ -1,44 +1,57 @@
 This is one of two basic configuration files for PTF. It contains some basic information:
 
 
-### TrexPairsLocation
+### Section Host
+
+The config file is split into sections All these sections are surrounded by curly brackets like this
+
+    "Host": {
+      "TrexPairsLocation": "...",
+      "PoloPairsLocation": "...",
+      "HostName": "BTC",
+      ...
+    },
+
+The Host section is the first one containing these variables:
+
+#### TrexPairsLocation
 
     "TrexPairsLocation": "/opt/bot/trex/trading"
 
 The path to the location of your Bittrex `trading` folder. The folder where `pairs.properties` is located. (Optional, can be empty if you're not running a bot on Bittrex)
 
-### PoloPairsLocation
+#### PoloPairsLocation
 
     "PoloPairsLocation": "/opt/bot/polo/trading"
 
 The same as TrexPairsLocation but for your Poloniex bots. (Optional, can be empty if you're not running a bot on Poloniex)
 
-### HostName
+#### HostName
 
     "HostName": "BTC"
 
 The Name of your instance. When running multiple instances this helps to separate them in Telegram Messages.
 
-### ServerUrls
+#### ServerUrls
 
     "ServerUrls": "http://localhost:5010;http://123.456.78.9:5010",
 
 This needs to contain IP addresses or localhosts in URL format including a port where PTF starts its Webserver. This is not used but will later be used for monitoring. Select a free port and add your localhost and/or external to start the Server for. Important: Domain names won't work here thought they will work to access the server. When running multiple instances change the ports for every instance.
 
-### CalculateTrailingValues
+#### CalculateTrailingValues
 
    "CalculateTrailingValues": "true"
 
 If set to false you can disable the calculation of the values for trailing buy and trailing profit. Instead a static value will be used.
 
-### TelegramBotId and TelegramChatId`
+#### TelegramBotId and TelegramChatId`
 
     "TelegramBotId": "4178xxx:AAxxxxxxxxxxxxxxTY",
     "TelegramChatId": "1xxxxx6",
 
 The BotId and ChatId of your Telegram Bot if you are going to use one. PTF will notify you of market changes via this bot. Keep this secret.
 
-### TwitterConsumerKey, ConsumerSecret, UserAccessToken and UserAccessSecret`
+#### TwitterConsumerKey, ConsumerSecret, UserAccessToken and UserAccessSecret`
 
     "TwitterConsumerKey": "",
     "TwitterConsumerSecret": "",
@@ -47,13 +60,13 @@ The BotId and ChatId of your Telegram Bot if you are going to use one. PTF will 
 
 Your Twitter app data if you are using the Twitter sentiment feature.
 
-### PythonCommand
+#### PythonCommand
 
     "PythonCommand": "/usr/bin/python"
 
 If you want to use the Google Trends feature you need to have Python installed on your OS. Additionally you will need to `pip install pytrends` which PTF will use to query Google for the trends. Put the path to your Python binary here.
 
-### BoughtPriceOverrides
+### Section BoughtPriceOverrides
 
     "BoughtPriceOverrides": [
       {
@@ -65,10 +78,10 @@ If you want to use the Google Trends feature you need to have Python installed o
 
 In this section you can do some overrides for the BoughtPrice and Date. PTF will copy this to all your markets so you don't need to put it manually into all of your markets `pairs.properties`.
 
-### Log settings
+### Section: Serilog
 
     "Serilog": {
       "MinimumLevel": "Information"
-    }
+    },
 
 Defines the log level. When set to `Debug` more information is logged to the console. Might help tracking down problems but usually `Information` should be good.
