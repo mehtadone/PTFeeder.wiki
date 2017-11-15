@@ -44,7 +44,7 @@ This needs to contain IP addresses or localhosts in URL format including a port 
 
 PT Feeder by default calculates the optimal trailing buy and profit based on historic candles. Several settings use this calculation as a base for the configured offsets (see appsettings.json). 
 
-If "CalculateTrailingValues" is set to false, the value set in MaxTrailingBuy is used as the base and the values from candles are not used.
+If `CalculateTrailingValues` is set to `false`, the value set in `MaxTrailingBuy` (appsettings.json) is used as the base and the values from candles are not used. If set to `true` the `MaxTrailingBuy` value will define define the cap that this value van get. The same is true for `MaxTrailingProfit`
 
 #### TelegramBotId and TelegramChatId`
 
