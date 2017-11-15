@@ -5,8 +5,8 @@
 ### Configuration
 - **[General](https://github.com/mehtadone/PTFeeder/wiki/Configuration)**
 - [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json)
-- [appsettings.json](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json)
-- Market configs
+- [appsettings.json](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json) (in progress)
+- Market configs (in progress)
 
 ### More
 - [Donate](https://github.com/mehtadone/PTFeeder/wiki#donations-welcome)
