@@ -8,10 +8,106 @@ The General section of this file sets some basic values that partly get overridd
 
     "BaseCurrency": "BTC"
 
-The Currency/Market your Bot is trading on. Should match the MARKET = BTC value in your PAIRS.properties file for ProfitTrailer
+The Currency/Market your Bot is trading on. Should match the MARKET = BTC value in your PAIRS.properties file for ProfitTrailer. It is translated to the MARKET property. 
 
 #### Cost
 
     "Cost": "0.003"
 
-The Base value for cost per trade. It will be modified later by market conditions but this is the Base value for these modifications.
+The Base value for cost per trade. It will be modified later by market conditions but this is the Base value for these modifications. It is translated to the ALL_max_cost property in pairs.properties. 
+
+#### DefaultBuyStrategy
+
+    "DefaultBuyStrategy": "LOWBB"
+
+This the strategy to use for buying and all values should be entered that relate to this strategy. e.g A DefaultBuyValue of 50 makes no sense for SMASPREAD. It is translated to the ALL_buy_strategy property. 
+
+#### DefaultBuyValue
+
+    "DefaultBuyValue": "30"
+
+This is the default value to base the BuyValueOffset off and is used for the ALL_buy_value property.  
+
+#### DefaultSellValue
+
+    "DefaultSellValue": "1"
+
+This is the default value to base the SellValueOffset off and is used for the ALL_sell_value property. 
+ 
+#### DefaultDcaEnabled
+
+    "DefaultDcaEnabled": "false"
+
+This is the default value for DCA enabled. False always takes precedence, so if any value is false, DCA Enabled will always be false. It is translated to the ALL_DCA_enabled property. 
+
+#### ExcludedPairs
+
+    "ExcludedPairs": "BTS,BTA,DAR,DRACO,SLING,CRYPT,DOGE,UNO,SC,INCNT,NAUT,SJCX,NOTE"
+
+Exclude creating overrides for these pairs. 
+
+#### MaxTrailingBuy
+
+    "MaxTrailingBuy": "0.25"
+
+This is the maximum value the trailing buy can be. All TrailingBuyOffset are based off this value. It is translated to the ALL_trailing_buy property. 
+
+#### MaxTrailingProfit
+
+    "MaxTrailingProfit": "0.25"
+
+This is the maximum value the trailing profit can be. All TrailingProfitOffset are based off this value. It is translated to the ALL_trailing_profit property. 
+
+#### MinTrailingBuy
+
+    "MinTrailingBuy": "0.05"
+
+This is the minimum value the trailing buy can be. 
+
+#### MinTrailingProfit
+
+    "MinTrailingProfit": "0.05"
+
+This is the minimum value the trailing profit can be. 
+
+#### DcaTrailingBuy
+
+    "DcaTrailingBuy": "0.15"
+
+This is the base value of the DCA trailing buy. All DcaTrailingBuyOffset will be applied to this value. It is translated to 
+
+#### DcaTrailingProfit
+
+    "DcaTrailingProfit": "0.15"
+
+This is the base value of the DCA trailing profit. All DcaTrailingProfit will be applied to this value. 
+
+#### MinBuyVolume
+
+    "MinBuyVolume": "10"
+
+This is minimum volume for pairs to be used in creating overrides. It is translated to the ALL_min_buy_volume property. 
+
+#### MinPrecision
+
+    "MinPrecision": "7"
+
+This is the number of trailing zeros before the first number in a price. It is used to spot low santoshi coins. For example, a coin with a price of 0.000000001 will not be generated as its min precision is 8. It is translated to the  ALL_min_buy_price, and a value of 7 will set this to 0.00000001.
+
+#### DefaultNumberOfPairs
+
+    "DefaultNumberOfPairs": "60"
+
+This is the default number of pairs to base MaxPairsOffset off. It is translated to ALL_max_trading_pairs property. 
+
+#### TopCurrenciesToCheck
+
+    "TopCurrenciesToCheck": "50"
+
+When measuring top coins trend, this is how many top coins to check by volume. In this example, the top 50 coins will be checked and their price change over the MinutesToMeasureTrend property and the average change calculated. This average is used for the MaxTopCoinAverageChange property. 
+
+#### MinutesToMeasureTrend
+
+    "MinutesToMeasureTrend": "120"
+
+This is how many minutes to measure the trend, up to a maximum of 1440. It is used to measure top coins trends, BTC trend and the trend of each individual coin. 
