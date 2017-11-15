@@ -7,3 +7,6 @@
 - [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json)
 - [appsettings.json](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json)
 - Market configs
+
+### More
+- [Donate](https://github.com/mehtadone/PTFeeder/wiki#donations-welcome)
