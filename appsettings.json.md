@@ -28,6 +28,17 @@ This the strategy to use for buying and all values should be entered that relate
 
 This is the default value to base the BuyValueOffset off and is used for the ALL_buy_value property.  
 
+**WARNING!** If a negative value is used for DefaultBuyValue you will need to reverse all occurences of BuyValueOffset in the config! Since the actual buy value is calculated as DefaultBuyValue + DefaultBuyValue * BuyValueOffset/100, when using negative DefaultBuyValue, it will make the calculated value higher when using a negative offset and vice versa. 
+
+Example: 
+
+DefaultBuyValue: "-10"
+
+BuyValueOffset: "-10"
+
+This will result in the calculated buy_value of -9 (because -10% of -10 is 1 and -10 plus 1 is -9) which is probably not what you want if you wanted to lower the value. Thus, for this to correctly work, you will have to swap the BuyValueOffset to +10 instead. 
+**Don't forget to change it back once you change the DefaultBuyValue to positive again!**
+
 #### DefaultSellValue
 
     "DefaultSellValue": "1"
