@@ -131,7 +131,7 @@ This is minimum volume for pairs to be used in creating overrides. It is transla
 
     "MinPrecision": "7"
 
-This is the number of trailing zeros before the first number in a price. It is used to spot low santoshi coins. For example, a coin with a price of 0.000000001 will not be generated as its min precision is 8. It is translated to the  ALL_min_buy_price, and a value of 7 will set this to 0.00000001.
+This is the number of trailing zeros before the first number in a price. It is used to spot low satoshi coins. For example, a coin with a price of 0.000000001 will not be generated as its min precision is 8. It is translated to the  ALL_min_buy_price, and a value of 7 will set this to 0.00000001.
 
 #### DefaultNumberOfPairs
 
