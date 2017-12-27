@@ -55,27 +55,6 @@ If set to `true` the candles are used and the `MaxTrailingBuy` value will define
 
 The BotId and ChatId of your Telegram Bot if you are going to use one. PTF will notify you of market changes via this bot. Keep this secret.
 
-#### TwitterConsumerKey, ConsumerSecret, UserAccessToken and UserAccessSecret`
-
-    "TwitterConsumerKey": "",
-    "TwitterConsumerSecret": "",
-    "TwitterUserAccessToken": "",
-    "TwitterUserAccessSecret": "",
-
-Your Twitter app data if you are using the Twitter sentiment feature.
-
-### Section: BoughtPriceOverrides
-
-    "BoughtPriceOverrides": [
-      {
-        "Coin": "IOC",
-        "BoughtPrice": "0.00005",
-        "BoughtDate": "2017-01-01"
-      },
-    ],
-
-In this section you can do some overrides for the BoughtPrice and Date. PTF will copy this to all your markets so you don't need to put it manually into all of your markets `pairs.properties`.
-
 ### Section: Serilog
 
     "Serilog": {
