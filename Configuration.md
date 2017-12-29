@@ -8,4 +8,4 @@ __When PTF generates config files for PT it completely overwrites your existing 
 
 All configuration files of PTF are located within the `config` sub folder. When updating PTF to a new version, be sure not to overwrite this folder. Depending on the changes from the last update, the configuration files may need to be altered. Please be sure to review the Changelog for notes on that and/or also review the config files included in the download package to make sure you have everything important in your config.
 
-**Note**: Changes to configuration files are automatically recognized by PTF while it is running and will be used automatically after a few minutes. This feature is called Hotconfig reload and isn't perfected yet so you sometimes may have to manually reload PT Feeder.
+**Note**: Changes to configuration files are NOT automatically recognized by PTF while it is running. You will need to manually restart PT Feeder.
