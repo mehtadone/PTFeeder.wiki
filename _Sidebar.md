@@ -8,6 +8,8 @@
 - [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json)
 - [appsettings.json - offset calculation](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-Calculation)
 - [appsettings.json - general section](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) 
+- [appsettings.json - market conditions](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Market-Conditions) 
+- [appsettings.json - offset groups](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Market-Conditions)
 - Market configs 
 
 ### More
