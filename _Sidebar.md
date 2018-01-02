@@ -12,5 +12,5 @@
 - [appsettings.json - offset groups](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Market-Conditions)
 - Market configs 
 
-### More
+### How do I get it
 - [Resellers](https://github.com/mehtadone/PTFeeder/wiki/How-do-I-get-it%3F)
