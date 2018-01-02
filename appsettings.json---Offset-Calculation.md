@@ -1,4 +1,4 @@
-### Important: Offset Calculation
+### Offset Calculation
 
 From the documentation below you will find that the whole configuration is based on base values and calculated Offsets. Different values are modified that way depending on the situation of the market or single coins. To understand what values result from this, you need to understand the way they are calculated. 
 
