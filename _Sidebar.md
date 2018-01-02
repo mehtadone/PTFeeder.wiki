@@ -9,4 +9,4 @@
 - Market configs (in progress)
 
 ### More
-- [Donate](https://github.com/mehtadone/PTFeeder/wiki#donations-welcome)
+- [Resellers](https://github.com/mehtadone/PTFeeder/wiki/How-do-I-get-it%3F)
