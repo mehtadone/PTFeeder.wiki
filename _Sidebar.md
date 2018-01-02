@@ -7,7 +7,7 @@
 - [Licensing](https://github.com/mehtadone/PTFeeder/wiki/Licensing)
 - [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json)
 - [appsettings.json - offset calculation](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-Calculation)
-- [appsettings.json](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json) 
+- [appsettings.json - general section](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) 
 - Market configs 
 
 ### More
