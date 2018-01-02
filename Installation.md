@@ -17,7 +17,7 @@ PT Feeder runs on all major Operating Systems including but not only Windows, ma
 
     __Important!__ Be sure to have your configuration set according to the documentation and your personal needs. 
 
-    **This is your responsibility!** The included example configuration is not meant to be running as is.
+    **This is your responsibility!** Read all the documentation on the wiki. If you have questions, ask your reseller. The included example configuration is not meant to be running as is. It is written to show all possibilities of the tool and running as is will result in minimal buys. 
 
 - #### 3. Start PT Feeder
 
