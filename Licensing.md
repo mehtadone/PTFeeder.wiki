@@ -1,0 +1,11 @@
+Each PT Feeder license can be used with up to 4 Profit Trailer api keys. 
+
+PTF doesn't need to run in any special directory or within the directory of PT. It just needs to know where the `trading` directory of PT is to copy over the generated configuration.
+
+__When PTF generates config files for PT it completely overwrites your existing configuration files in the `trading` folder. Be aware of that and create a backup copy before you start PTF if you think it would be good to keep them.__
+
+## Configuration files of PTF
+
+All configuration files of PTF are located within the `config` sub folder. When updating PTF to a new version, be sure not to overwrite this folder. Depending on the changes from the last update, the configuration files may need to be altered. Please be sure to review the Changelog for notes on that and/or also review the config files included in the download package to make sure you have everything important in your config.
+
+**Note**: Changes to configuration files are NOT automatically recognized by PTF while it is running. You will need to manually restart PT Feeder.
