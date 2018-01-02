@@ -3,6 +3,7 @@
 * [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
 
 ### Configuration
+- [Licensing](https://github.com/mehtadone/PTFeeder/wiki/Licensing)
 - **[General](https://github.com/mehtadone/PTFeeder/wiki/Configuration)**
 - [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json)
 - [appsettings.json](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json) (in progress)
