@@ -1,6 +1,6 @@
 Each PT Feeder license can be used with up to 4 Profit Trailer api keys. Each PT Feeder instance will generate config files for all 3 exchanges provided they are on the same market. (BTC, ETH, USDT for example)
 
-Your reseller will have provided you with a PT Feeder license key. This needs to be added into hostsettings.json. 
+Your reseller will have provided you with a PT Feeder license key. This needs to be added into [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json). 
 
 Next you will need to associate your exchange api key with that PT Feeder license key. This can be done via the PT Feeder license bot [here](https://t.me/ptfeederlicensebot) and typing /manage.
 
