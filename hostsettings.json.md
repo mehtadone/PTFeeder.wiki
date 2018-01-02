@@ -18,13 +18,19 @@ The Host section is the first one containing these variables:
 
     "TrexPairsLocation": "/opt/bot/trex/trading"
 
-The path to the location of your Bittrex `trading` folder. The folder where `pairs.properties` is located. (Optional, can be empty if you're not running a bot on Bittrex)
+The path to the location of your Bittrex `trading` folder. The folder where `pairs.properties` is located. (Optional, should be empty if you're not running a bot on Bittrex). Note that windows path will need \\, for example `C:\\Users\\HeMan\\Desktop\\trex\\PT\\trading`
 
 #### PoloPairsLocation
 
     "PoloPairsLocation": "/opt/bot/polo/trading"
 
-The same as TrexPairsLocation but for your Poloniex bots. (Optional, can be empty if you're not running a bot on Poloniex)
+The same as TrexPairsLocation but for your Poloniex bots. (Optional, should be empty if you're not running a bot on Poloniex). or example `C:\\Users\\HeMan\\Desktop\\polo\\PT\\trading`
+
+#### BinancePairsLocation
+
+    "BinancePairsLocation": "/opt/bot/binance/trading"
+
+The same as PoloPairsLocation but for your Binance bots. (Optional, should be empty if you're not running a bot on Binance). or example `C:\\Users\\HeMan\\Desktop\\binance\\PT\\trading`
 
 #### HostName
 
@@ -32,11 +38,23 @@ The same as TrexPairsLocation but for your Poloniex bots. (Optional, can be empt
 
 The Name of your instance. When running multiple instances this helps to separate them in Telegram Messages.
 
+#### LicenseKey
+
+    "LicenseKey": "XXXX-XXXX-XXXX-XXXX"
+
+This is the license key for PT Feeder provided to you by your reseller. 
+
 #### ServerUrls
 
     "ServerUrls": "http://localhost:5010;http://123.456.78.9:5010",
 
 This needs to contain IP addresses or localhosts in URL format including a port where PTF starts its Webserver. This is not used but will later be used for monitoring. Select a free port and add your localhost and/or external to start the Server for. Important: Domain names won't work here thought they will work to access the server. When running multiple instances change the ports for every instance.
+
+#### MarketConditionCheckInMinutes
+
+    "MarketConditionCheckInMinutes": "5"
+
+This is how often PT Feeder should check for changes in the market condition. If you are using Profit Trailer on Binance, you should set this 5 or more to avoid IP bans. 
 
 #### CalculateTrailingValues
 
@@ -47,6 +65,18 @@ PT Feeder by default calculates the optimal trailing buy and profit based on his
 If `CalculateTrailingValues` is set to `false`, the value set in `MaxTrailingBuy` (appsettings.json) is used as the base and the values from candles are not used. 
 
 If set to `true` the candles are used and the `MaxTrailingBuy` value will define define the cap that this value can get to. The same is true for `MaxTrailingProfit`
+
+#### UseMaxCostPercentage
+
+    "UseMaxCostPercentage": "true"
+
+If this is set to `true`, then the `Cost` value in appsettings.json will use a percentage of your TCV. If this is set to false, then the `Cost` is an absolute value. 
+
+#### UseMinBuyBalancePercentage
+
+    "UseMinBuyBalancePercentage": "true"
+
+If this is set to `true`, then the `MinBuyBalance` value in appsettings.json will use a percentage of your TPV. If this is set to `false`, then the `MinBuyBalance` is an absolute value.
 
 #### TelegramBotId and TelegramChatId`
 
