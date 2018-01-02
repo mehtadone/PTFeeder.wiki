@@ -22,3 +22,14 @@ So why should I get it? There are many variables that need to be taken into acco
 * Detect optimal trailing buy and sell per coin based on market situation
 * Adjust most configurations per pair automatically based on market situation
 * Dynamic generation of all properties files for Profit Trailer. 
+
+### Examples of what can be done
+
+If BTC rises by 5%, then lower my buy value by 50%. 
+If a coin has been dropping in price for the last 2 hours, then increase my trailing buy by 10%. 
+If the volume of a coin is less than 500 BTC, then lower my cost per trade by 20%. 
+If the price of a coin is less than 0.005%, then lower my trailing profit by 15%. 
+If the average price change of the top 30 coins have dropped in the last 12 hours, then don't enabled DCA for any coin. 
+If the BTC drops by 10%, then increase my max pairs by 30%. 
+
+And yes, you can do all of the above all at once.
