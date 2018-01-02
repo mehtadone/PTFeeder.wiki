@@ -2,7 +2,9 @@ This is documentation for PT Feeder.
 
 ### Notes
 
-PT Feeder is an authorised add on to Profit Trailer. It is developed and supported by a different team and the Profit Trailer support channels will not be able to provide any support information about this tool. 
+PT Feeder is an authorised add on to Profit Trailer. 
+
+However it is developed and supported by a different team and the Profit Trailer support channels will not be able to provide any support information about this tool. 
 
 ### Warning
 
