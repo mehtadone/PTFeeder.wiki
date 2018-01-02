@@ -32,6 +32,8 @@ So please be careful especially when using a negative DefaultBuyValue as your of
 
 The General section of this file sets some basic values that partly get overridden and or mofidied in market or coin related sections later in the file. It is worth noting that PT Feeder generates coin specific overrides which in turn makes majority of the ALL_ properties obsolete. Only the ALL properties that not been overriden will have an impact on PT and they can be added in pairs.txt. 
 
+Before reading these, you should be familiar with the Profit Trailer properties that they get translated to. These can be found [here](https://wiki.profittrailer.io/doku.php)
+
 #### BaseCurrency
 
     "BaseCurrency": "BTC"
@@ -42,21 +44,21 @@ The Currency/Market your Bot is trading on. Should match the MARKET = BTC value 
 
     "Cost": "0.003"
 
-The Base value for cost per trade. It will be modified later by market conditions but this is the Base value for these modifications. It is translated to the ALL_max_cost property in pairs.properties. 
+The Base value for cost per trade. It will be modified later by market conditions but this is the Base value for these modifications. It is translated to the ALL_max_cost property in pairs.properties. If UseMaxCostPercentage in hostsettings.json is set to true, then this should be a a percentage value. 
 
-#### DefaultBuyStrategy
+#### BuyStrategy
 
-    "DefaultBuyStrategy": "LOWBB"
+    "BuyStrategy": "LOWBB"
 
 This the strategy to use for buying and all values should be entered that relate to this strategy. e.g A DefaultBuyValue of 50 makes no sense for SMASPREAD. It is translated to the ALL_buy_strategy property. 
 
-#### DefaultBuyValue
+#### BuyValue
 
-    "DefaultBuyValue": "30"
+    "BuyValue": "30"
 
 This is the default value to base the BuyValueOffset off and is used for the ALL_buy_value property.  
 
-**WARNING!** If a negative value is used for DefaultBuyValue you will need to reverse all occurences of BuyValueOffset in the config! Since the actual buy value is calculated as DefaultBuyValue + DefaultBuyValue * BuyValueOffset/100, when using negative DefaultBuyValue, it will make the calculated value higher when using a negative offset and vice versa. 
+**WARNING!** If a negative value is used for DefaultBuyValue you will need to reverse all occurrences of BuyValueOffset in the config! Since the actual buy value is calculated as DefaultBuyValue + DefaultBuyValue * BuyValueOffset/100, when using negative DefaultBuyValue, it will make the calculated value higher when using a negative offset and vice versa. 
 
 Example: 
 
@@ -67,23 +69,29 @@ BuyValueOffset: "-10"
 This will result in the calculated buy_value of -9 (because -10% of -10 is 1 and -10 plus 1 is -9) which is probably not what you want if you wanted to lower the value. Thus, for this to correctly work, you will have to swap the BuyValueOffset to +10 instead. 
 **Don't forget to change it back once you change the DefaultBuyValue to positive again!**
 
-#### DefaultSellValue
+#### SellValue
 
-    "DefaultSellValue": "1"
+    "SellValue": "1"
 
 This is the default value to base the SellValueOffset off and is used for the ALL_sell_value property. 
  
-#### DefaultDcaEnabled
+#### DcaEnabled
 
-    "DefaultDcaEnabled": "false"
+    "DcaEnabled": "false"
 
-This is the default value for DCA enabled. False always takes precedence, so if any value is false, DCA Enabled will always be false. It is translated to the ALL_DCA_enabled property. 
+This is the default value for DCA enabled. False always takes precedence, so if any value is false, DCA Enabled will always be false. It is translated to the ALL_DCA_enabled property. This can also be a negative value to trigger DCA after a percentage drop of price. The corresponding offset is DcaEnabled. 
 
-#### ExcludedPairs
+#### DcaEnabled
 
-    "ExcludedPairs": "BTS,BTA,DAR,DRACO,SLING,CRYPT,DOGE,UNO,SC,INCNT,NAUT,SJCX,NOTE"
+    "DcaEnabled": "false"
 
-Exclude creating overrides for these pairs. 
+This is the default value for DCA enabled. False always takes precedence, so if any value is false, DCA Enabled will always be false. It is translated to the ALL_DCA_enabled property. This can also be a negative value to trigger DCA after a percentage drop of price. The corresponding offset is DcaEnabled. 
+
+#### MinBuyBalance
+
+    "MinBuyBalance": "0.02"
+
+This is the property that gets translated to ALL_min_buy_balance. If UseMinBuyBalancePercentage is set to true, this should be a percentage value. 
 
 #### MaxTrailingBuy
 
