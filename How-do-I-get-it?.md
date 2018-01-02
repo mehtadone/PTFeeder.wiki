@@ -1,0 +1,14 @@
+The following are the resellers for PT Feeder. Please contact them if you are interested in purchasing the product or would like any more info. 
+
+## [**CryptoProfitBot**](https://cryptoprofitbot.com/) (English) 
+[Discord](https://discord.gg/myaZ4JA)
+
+[YouTube](https://www.youtube.com/channel/UCCG84JjbL1Y38aN1Vtoa3ag)
+
+[Website](https://cryptoprofitbot.com/)
+
+## **[Gio](https://telegram.me/cnarbro)** (Korean)
+[Telegram](https://telegram.me/cnarbro)
+
+## [**Nawwo**](https://telegram.me/t1m3c) (Russian)
+[Telegram](https://telegram.me/t1m3c)
