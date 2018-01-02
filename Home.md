@@ -1,9 +1,22 @@
 This is documentation for PT Feeder.
-### Features
 
-PT Feeder is made to help you automatically configure PT depending on the situation on the Crypto markets. Therefore it scans exchanges while running and alters your configuration depending on the results. Here are some important factors PT Feeder works on:
+### Notes
+
+PT Feeder is an authorised add on to Profit Trailer. It is developed and supported by a different team and the Profit Trailer support channels will not be able to provide any support information about this tool. 
+
+### Warning
+
+This tool is not for beginners. If you are wondering how much extra profit this will make you, this probably isn't the tool for you yet. It is NOT paid for settings. This will require a thorough understanding of Profit Trailer configuration, how it works and buy and sell strategies. 
+
+The default settings in the zip file are there to show you all the possibilities of this tool. Using them out of the box will lead to a big reduction in trades. It is up to you, with the help of your reseller, to construct a strategy to your liking. 
+
+### Un-warning
+
+So why should I get it? There are many variables that need to be taken into account when constructing a strategy to use for Profit Trailer. Some of these, like BTC price, the trend of the coin, the volume of the coin all change constantly. Signalling a buy for a coin under these conditions can result in a "bag" or a poor buy. PT Feeder analyses all of these and more to generate specific pair overrides for all pairs based on their attributes at that moment in time and the criteria you have set. 
+
+### Some of the things PT Feeder does
 
 * Auto switch between different market configurations according to your settings and the current market trends
-* Set the buy volume (cost) per pair based on the price of the coin
 * Detect optimal trailing buy and sell per coin based on market situation
 * Adjust most configurations per pair automatically based on market situation
+* Dynamic generation of all properties files for Profit Trailer. 
