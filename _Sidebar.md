@@ -10,7 +10,7 @@
 - [appsettings.json - general section](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) 
 - [appsettings.json - market conditions](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Market-Conditions) 
 - [appsettings.json - offset groups](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Market-Conditions)
-- Market configs 
+- [Market configs](https://github.com/mehtadone/PTFeeder/wiki/Market-Configs) 
 
 ### How do I get it
 - [Resellers](https://github.com/mehtadone/PTFeeder/wiki/How-do-I-get-it%3F)
