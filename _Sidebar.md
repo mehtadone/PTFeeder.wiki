@@ -3,6 +3,7 @@
 * [Videos](https://github.com/mehtadone/PTFeeder/wiki/Videos)
 * [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
 * [Upgrade Instructions](https://github.com/mehtadone/PTFeeder/wiki/Upgrade-Instructions)
+* [Changes to make](https://github.com/mehtadone/PTFeeder/wiki/Changes-To-Make)
 
 ### Configuration
 - [General](https://github.com/mehtadone/PTFeeder/wiki/Configuration)
