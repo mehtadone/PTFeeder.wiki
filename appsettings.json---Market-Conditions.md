@@ -22,6 +22,6 @@ This is saying that if the maximum change of the top coins from your configured 
 
 This is saying that if the minimum change of your base coin (e.g ETH or BTC) is more than this min of 2% (e.g 5%), then we are in this market condition and will use the below offsets. 
 
-The above two are OR. If one OR the other is true, then this is the market condition. 
+The above two are OR. If one OR the other is true, then this is the market condition. You can also use just one line here, if so desired. 
 
 The rest of the items can be anything from the pairs offset list or DCA offset list. 
