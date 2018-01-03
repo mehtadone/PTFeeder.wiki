@@ -8,7 +8,6 @@
 - [Hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json)
 - [Offset calculation](https://github.com/mehtadone/PTFeeder/wiki/Trailing-Calculation)
 - [Trailing volatility calculation](https://github.com/mehtadone/PTFeeder/wiki/Trailing-Volatility)
-- [Optimal trailing calculation](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-Calculation)
 - [Appsettings.json - general section](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) 
 - [Appsettings.json - market conditions](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Market-Conditions)
 - [Appsettings.json - dca offsets](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---DCA-Offset-List)
