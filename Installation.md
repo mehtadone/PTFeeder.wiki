@@ -7,7 +7,7 @@ PT Feeder runs on all major Operating Systems including but not only Windows, ma
 
 - #### 1. Install PT Feeder
 
-     Download the latest version of the application from the Releases section of github. 
+     Download the latest version of the application from the [Releases](https://github.com/mehtadone/PTFeeder/releases) section of github. 
 
      Extract the zip file containing the PT Feeder package to a directory of your choice. 
 
