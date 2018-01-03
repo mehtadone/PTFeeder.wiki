@@ -33,4 +33,4 @@ A .json file to easily integrate it into pm2 is included in the release zip file
 
 ### Testing
 
-We encourage you test the output of the properties files before going live with PT Feeder. You can do this by creating a copy of your Profit Trailer installation and pointing PT Feeder to the trading directory within that copy. You do this by editing your hostsettings.json in PT Feeder. 
+We encourage you test the output of the properties files before going live with PT Feeder. You can do this by creating a copy of your Profit Trailer installation and pointing PT Feeder to the trading directory within that copy. You do this by editing your hostsettings.json in PT Feeder. Then start PT Feeder and once its completes its first run, you can view the .properties files it has generated. 
