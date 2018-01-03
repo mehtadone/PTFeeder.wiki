@@ -8,7 +8,7 @@ However it is developed and supported by a different team and the Profit Trailer
 
 ### Warning
 
-This tool is not for beginners. If you are wondering how much extra profit this will make you, this probably isn't the tool for you yet. It is NOT paid for settings. This will require a thorough understanding of Profit Trailer configuration, how it works and buy and sell strategies. 
+This tool is not for beginners. If you are wondering how much extra profit this will make you, this probably isn't the tool for you yet. It is NOT paid for settings. This will require a thorough understanding of Profit Trailer configuration, how it works and buy and sell strategies. Please read the [Profit Trailer wiki](https://wiki.profittrailer.io/doku.php) first. 
 
 The default settings in the zip file are there to show you all the possibilities of this tool. Using them out of the box will lead to a big reduction in trades. It is up to you, with the help of your reseller, to construct a strategy to your liking. 
 
