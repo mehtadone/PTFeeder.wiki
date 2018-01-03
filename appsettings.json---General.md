@@ -23,7 +23,7 @@ The Base value for cost per trade. It will be modified later by market condition
 
     "BuyStrategy": "LOWBB"
 
-This the strategy to use for buying and all values should be entered that relate to this strategy. e.g A DefaultBuyValue of 50 makes no sense for SMASPREAD. It is translated to the ALL_buy_strategy property. 
+This the strategy to use for buying and all values should be entered that relate to this strategy. e.g A BuyValue of 50 makes no sense for SMASPREAD. It is translated to the ALL_buy_strategy property. 
 
 #### BuyValue
 
@@ -31,7 +31,7 @@ This the strategy to use for buying and all values should be entered that relate
 
 This is the default value to base the BuyValueOffset off and is used for the ALL_buy_value property.  
 
-**WARNING!** If a negative value is used for DefaultBuyValue you will need to reverse all occurrences of BuyValueOffset in the config! Since the actual buy value is calculated as DefaultBuyValue + DefaultBuyValue * BuyValueOffset/100, when using negative DefaultBuyValue, it will make the calculated value higher when using a negative offset and vice versa. 
+**WARNING!** If a negative value is used for BuyValue you will need to reverse all occurrences of BuyValueOffset in the config! Since the actual buy value is calculated as BuyValue + BuyValue * BuyValueOffset/100, when using negative BuyValue, it will make the calculated value higher when using a negative offset and vice versa. 
 
 Example: 
 
