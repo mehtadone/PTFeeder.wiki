@@ -60,7 +60,7 @@ This is how often PT Feeder should check for changes in the market condition. If
 
     "CalculateTrailingValues": "true"
 
-PT Feeder by default calculates the optimal trailing buy and profit based on historic candles. Several settings use this calculation as a base for the configured offsets (see appsettings.json). 
+PT Feeder by default [calculates the optimal trailing buy and profit](https://github.com/mehtadone/PTFeeder/wiki/Trailing-Volatility) based on historic candles. Several settings use this calculation as a base for the configured [offsets](https://github.com/mehtadone/PTFeeder/wiki/Trailing-Calculation). 
 
 If `CalculateTrailingValues` is set to `false`, the value set in `MaxTrailingBuy` (appsettings.json) is used as the base and the values from candles are not used. 
 
