@@ -16,7 +16,7 @@ In this example above we have:
 
   `"MaxTopCoinAverageChange": "-3"`
 
-This is saying that is the maximum change of the top coins from your configured exchanges is less than this max of -3% (e.g -5%), then we are in this market condition and will use the below offsets. The number of coins whose percentage price change is measured is configured in TopCurrenciesToCheck in the General Section of appsettings.json. 
+This is saying that if the maximum change of the top coins from your configured exchanges is less than this max of -3% (e.g -5%), then we are in this market condition and will use the below offsets. The number of coins whose percentage price change is measured is configured in TopCurrenciesToCheck in the General Section of appsettings.json. 
 
  `"MinBaseCoinPriceChange": "3",`
 
