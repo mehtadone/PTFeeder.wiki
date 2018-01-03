@@ -168,6 +168,11 @@ This is translated to sell_strategy in dca.properites. Note this is not pair spe
 
 This is translated to sell_value in dca.properites. Note this is not pair specific. 
 
+#### DcaSellTrigger
+
+    "DcaSellValue": "0.6"
+
+This is translated to sell_trigger in dca.properites. Note this is not pair specific. 
 
 #### MinBuyVolume
 
