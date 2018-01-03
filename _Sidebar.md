@@ -1,6 +1,7 @@
 ### Intro  & Installation
 * [Introduction](https://github.com/mehtadone/PTFeeder/wiki)
 * [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
+* [Upgrade Instructions](https://github.com/mehtadone/PTFeeder/wiki/Upgrade-Instructions)
 
 ### Configuration
 - [General](https://github.com/mehtadone/PTFeeder/wiki/Configuration)
