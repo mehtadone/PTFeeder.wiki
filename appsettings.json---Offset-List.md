@@ -1,0 +1,70 @@
+Each of the following offsets are optional. They can be added to any grouping or market condition and are applied as per this page. 
+
+## Pair Specific Offsets. 
+
+### BuyValueOffset
+
+`"BuyValueOffset": "50"`
+
+Offsets the default BuyValue and gets translated to XXX-XXX_buy_value
+
+### CostOffset
+
+`"CostOffset": "4"`
+
+Offsets the default Cost and gets translated to XXX-XXX_max_cost or XXX-XXX_max_cost_percentage depending on your UseMaxCostPercentage in hostsettings.json
+
+### DcaEnabled
+
+`"DcaEnabled": "-5"`
+
+Offsets the default DcaEnabled if the value is a number or it can be true or false. If it is true or false, and there is another offset which is also true or false, then false always takes precedence. It gets translated to XXX-XXX_DCA_enabled. 
+
+### MaxBuySpreadOffset
+
+`"MaxBuySpreadOffset": "50"`
+
+Offsets the default MaxBuySpread and gets translated to XXX-XXX_max_buy_spread
+
+### MaxPairsOffset
+
+`"MaxPairsOffset": "50"`
+
+Offsets the default NumberOfPairs and gets translated to XXX-XXX_max_trading_pairs
+
+### MinBuyBalanceOffset
+
+`"MinBuyBalanceOffset": "50"`
+
+Offsets the default MinBuyBalance and gets translated to XXX-XXX_min_buy_balance if in your hostsettings.json you have it set to use absolute values, or XXX-XXX_min_buy_balance_percentage if you have it set to use percentages. 
+
+### MinProfitOffset
+
+`"MinProfitOffset": "50"`
+
+Offsets the default MinProfit and gets translated to XXX-XXX_min_profit. Note that this is only used for the HIGHBB sell strategy. 
+
+### SellOnlyMode
+
+`"SellOnlyMode": "true"`
+
+If this is set, then this property is set: XXX-XXX_sell_only_mode = true
+
+### SellValueOffset
+
+`"SellValueOffset": "50"`
+
+Offsets the default SellValue and gets translated to XXX-XXX_sell_value.
+
+### TrailingBuyOffset
+
+`"TrailingBuyOffset": "50"`
+
+Offsets the default MaxTrailingBuy and gets translated to XXX-XXX_trailing_buy.
+
+### TrailingProfitOffset
+
+`"TrailingProfitOffset": "50"`
+
+Offsets the default MaxTrailingProfit and gets translated to XXX-XXX_trailing_profit.
+
