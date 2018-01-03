@@ -4,13 +4,13 @@ PT Feeder is always in one market condition. Each market condition has its corre
 
 Each section of the market condition is checked sequentially. 
 
-     `   "FolderName": "01-superbear",`
-        `"MaxTopCoinAverageChange": "-3",`
-        `"MinBaseCoinPriceChange": "2",`
-        `"SellOnlyMode": "true",`
-        `"DcaEnabled": "false",`
-        `"TrailingProfitOffset": "-20",`
-        `"SellValueOffset": "-20"`
+    "FolderName": "01-superbear",
+    "MaxTopCoinAverageChange": "-3",
+    "MinBaseCoinPriceChange": "2",
+    "SellOnlyMode": "true",
+    "DcaEnabled": "false",
+    "TrailingProfitOffset": "-20",
+    "SellValueOffset": "-20"
 
 In this example above we have: 
 
