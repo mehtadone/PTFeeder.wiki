@@ -29,3 +29,8 @@ A .json file to easily integrate it into pm2 is included in the release zip file
     Now watch the log output, it will tell you a bit about what the program is doing. As soon as you hit Ctrl-C (PC) or CMD+C (macOS) the Program will stop. If you want to keep it running in the background, you can use [Screen](https://www.gnu.org/software/screen/manual/screen.html) or [tmux](https://github.com/tmux/tmux/wiki)
 
     If you're using pm2 just start `pm2 monit` to monitor all your processes started with pm2 and see their console outputs.
+
+
+### Testing
+
+We encourage you test the output of the properties files before going live with PT Feeder. You can do this by creating a copy of your Profit Trailer installation and pointing PT Feeder to the trading directory within that copy. You do this by editing your hostsettings.json in PT Feeder. 
