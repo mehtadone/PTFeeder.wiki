@@ -12,7 +12,8 @@
 - [Appsettings.json - general section](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) 
 - [Appsettings.json - market conditions](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Market-Conditions) 
 - [Appsettings.json - offset groups](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-Groups)
-- [Appsettings.json - offset list](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-List)
+- [Appsettings.json - dca offset list](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---DCA-Offset-List)
+- [Appsettings.json - pair offset list](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-List)
 - [Market configs](https://github.com/mehtadone/PTFeeder/wiki/Market-Configs) 
 
 ### How do I get it
