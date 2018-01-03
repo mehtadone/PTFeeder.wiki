@@ -1,0 +1,27 @@
+PT Feeder is always in one market condition. Each market condition has its corresponding folder where any non generated properties by PT Feeder can be added to the corresponding txt file. 
+
+### Market Conditions
+
+Each section of the market condition is checked sequentially. 
+
+     `   "FolderName": "01-superbear",`
+        `"MaxTopCoinAverageChange": "-3",`
+        `"MinBaseCoinPriceChange": "2",`
+        `"SellOnlyMode": "true",`
+        `"DcaEnabled": "false",`
+        `"TrailingProfitOffset": "-20",`
+        `"SellValueOffset": "-20"`
+
+In this example above we have: 
+
+  `"MaxTopCoinAverageChange": "-3"`
+
+This is saying that is the maximum change of the top coins from your configured exchanges is less than this max of -3% (e.g -5%), then we are in this market condition and will use the below offsets. The number of coins whose percentage price change is measured is configured in TopCurrenciesToCheck in the General Section of appsettings.json. 
+
+ `"MinBaseCoinPriceChange": "3",`
+
+This is saying that is the minimum change of your base coin (e.g ETH or BTC) is more than this min of 2% (e.g 5%), then we are in this market condition and will use the below offsets. 
+
+The above two are OR. If one OR the other is true, then this is the market condition. 
+
+The rest of the items can be anything from the configurable offset list. 
