@@ -35,12 +35,13 @@ This is the default value to base the BuyValueOffset off and is used for the ALL
 
 Example: 
 
-DefaultBuyValue: "-10"
+BuyValue: "-10"
 
 BuyValueOffset: "-10"
 
 This will result in the calculated buy_value of -9 (because -10% of -10 is 1 and -10 plus 1 is -9) which is probably not what you want if you wanted to lower the value. Thus, for this to correctly work, you will have to swap the BuyValueOffset to +10 instead. 
-**Don't forget to change it back once you change the DefaultBuyValue to positive again!**
+
+**Don't forget to change it back once you change the BuyValue to positive again!**
 
 #### SellValue
 
