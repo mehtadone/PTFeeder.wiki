@@ -1,6 +1,6 @@
 ## Here are various videos about PT Feeder
 
-## From [**CryptoProfitBot**](https://cryptoprofitbot.com/) (English) 
+## From [**CryptoProfitBot**](https://cryptoprofitbot.com/) 
 
 [PT Feeder Part 1](https://www.youtube.com/watch?v=YwtS9gg2IpQ)
 
