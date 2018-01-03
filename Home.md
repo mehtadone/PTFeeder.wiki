@@ -2,7 +2,7 @@ This is documentation for PT Feeder.
 
 ### Notes
 
-PT Feeder is an authorised add on to Profit Trailer. 
+PT Feeder is an authorised add on to [Profit Trailer](https://profittrailer.io/pt/mehtadone/), one of the best crypto trading bots. 
 
 However it is developed and supported by a different team and the Profit Trailer support channels will not be able to provide any support information about this tool. 
 
