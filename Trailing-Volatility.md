@@ -1,6 +1,8 @@
 PT Feeder calculates the volatility of each coin to be used in multiple places. 
 
-It does this by looking at all the five minute candles over the period defined in MinutesToMeasureTrend. It then takes the open price and the high price to see what was its upside movement of each of these and then gets an average of all the candles in that period. This is what PT Feeder calls the upside volatility. The same applies for the open and low price and this is what PT Feeder calls the downside volatility. 
+It does this by looking at all the five minute candles over the period defined in MinutesToMeasureTrend. 
+
+It then takes the open price and the high price to see what was its upside movement of each of these and then gets an average of all the candles in that period. This is what PT Feeder calls the upside volatility. The same applies for the open and low price and this is what PT Feeder calls the downside volatility. 
 
 ### Where this is used. 
 
