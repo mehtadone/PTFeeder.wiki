@@ -22,6 +22,12 @@ PT Feeder runs on all major Operating Systems including but not only Windows, ma
     Start the program by executing `dotnet pt-feeder.dll` or use [pm2](http://pm2.keymetrics.io/) to manage the process easily. 
 A .json file to easily integrate it into pm2 is included in the release zip file.
 
+    If you are on windows. 
+    1) Please open notepad and write `dotnet pt-feeder.dll`.
+    2) Save this file as pt-feeder.bat
+    3) Copy this file into the extracted folder. 
+    4) Double click on the pt-feeder.bat file. You should see pt-feeder running
+
 - #### 4. Monitor PT Feeder
 
     Now watch the log output, it will tell you a bit about what the program is doing. As soon as you hit Ctrl-C (PC) or CMD+C (macOS) the Program will stop. If you want to keep it running in the background, you can use [Screen](https://www.gnu.org/software/screen/manual/screen.html) or [tmux](https://github.com/tmux/tmux/wiki)
