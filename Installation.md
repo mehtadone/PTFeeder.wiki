@@ -19,14 +19,37 @@ PT Feeder runs on all major Operating Systems including but not only Windows, ma
 
 - #### 3. Start PT Feeder
 
-    Start the program by executing `dotnet pt-feeder.dll` or use [pm2](http://pm2.keymetrics.io/) to manage the process easily. 
-A .json file to easily integrate it into pm2 is included in the release zip file.
+    Start the program by executing `dotnet pt-feeder.dll` or use [pm2](http://pm2.keymetrics.io/) to manage the process easily. A .json file to easily integrate it into pm2 is included in the release zip file.
 
     If you are on windows. 
     1) Please open notepad and write `dotnet pt-feeder.dll`.
     2) Save this file as pt-feeder.bat
     3) Copy this file into the folder where you extracted the contents of the ptf release zip file. 
     4) Double click on the pt-feeder.bat file. You should see pt-feeder running
+
+    If you are on linux and want to run PT-Feeder as a System service 
+    1) vi /etc/systemd/service/ptf.service
+    2) Hit i key to get into insert mode and then paste the following
+     `Description=PT-Feeder
+     [Service]
+     WorkingDirectory=/profitbot/pt-feeder
+     ExecStart=/usr/bin/dotnet pt-feeder.dll
+     Type=Simple
+     User=profitbot
+     SyslogIdentifier=pt-feeder
+     
+     [Install]
+     WantedBy=multi-user.target
+
+   3) Press the ESC key, and type `:wq!` to save and exit
+   
+   Please ensure that WorkingDirectory points to the folder you extracted ptf a
+   Please change the User= line above to match the name of the system user you will be using to run ptf
+  
+   4) You can start and stop ptf now, using the following commands.
+      `sudo systemctl start ptf`
+      `sudo systemctl stop ptf`
+    
 
 - #### 4. Monitor PT Feeder
 
