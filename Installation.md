@@ -1,5 +1,9 @@
 PT Feeder runs on all major Operating Systems including but not only Windows, macOS and Linux. Follow these easy steps to get up and running PT Feeder. Be aware that you still need to configure it to your needs before you run it.
 
+_Are you a complete newbie and want us to handle the installation and configuration? Why not order the PT Feeder Install package?_ [https://cryptoprofitbot.com/shop/pt-feeder-install/](PT Feeder Installation Service)
+
+For those of you who want to setup on your own, following are the steps.
+
 - #### Install .Net for your Platform
     Install .Net core (2.0.3 or later) for your Operating System following the [official Instructions by Microsoft](https://www.microsoft.com/net/learn/get-started/linuxredhat), to up installing of the SDK. Version 2.0.0+ of the SDK is a prerequisite of PT Feeder. 
 
