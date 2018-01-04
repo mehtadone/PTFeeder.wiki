@@ -25,7 +25,7 @@ A .json file to easily integrate it into pm2 is included in the release zip file
     If you are on windows. 
     1) Please open notepad and write `dotnet pt-feeder.dll`.
     2) Save this file as pt-feeder.bat
-    3) Copy this file into the extracted folder. 
+    3) Copy this file into the folder where you extracted the contents of the ptf release zip file. 
     4) Double click on the pt-feeder.bat file. You should see pt-feeder running
 
 - #### 4. Monitor PT Feeder
