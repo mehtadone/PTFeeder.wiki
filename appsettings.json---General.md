@@ -171,7 +171,7 @@ This is translated to sell_value in dca.properites. Note this is not pair specif
 
 #### DcaSellTrigger
 
-    "DcaSellValue": "0.6"
+    "DcaSellTrigger": "0.6"
 
 This is translated to sell_trigger in dca.properites. Note this is not pair specific. 
 
