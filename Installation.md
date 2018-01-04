@@ -1,7 +1,5 @@
 PT Feeder runs on all major Operating Systems including but not only Windows, macOS and Linux. Follow these easy steps to get up and running PT Feeder. Be aware that you still need to configure it to your needs before you run it.
 
-_Are you a complete newbie and want us to handle the installation and configuration? Why not order the PT Feeder Install package?_ [https://cryptoprofitbot.com/shop/pt-feeder-install/](PT Feeder Installation Service)
-
 For those of you who want to setup on your own, following are the steps.
 
 - #### Install .Net for your Platform
