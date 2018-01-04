@@ -35,14 +35,21 @@ For those of you who want to setup on your own, following are the steps.
     1) vi /etc/systemd/service/ptf.service
     2) Hit i key to get into insert mode and then paste the following
      `Description=PT-Feeder`
+
      `[Service]`
+
      `WorkingDirectory=/profitbot/pt-feeder`
+
      `ExecStart=/usr/bin/dotnet pt-feeder.dll`
+
      `Type=Simple`
+
      `User=profitbot`
+
      `SyslogIdentifier=pt-feeder`
      
      `[Install]`
+
      `WantedBy=multi-user.target`
 
    3) Press the ESC key, and type `:wq!` to save and exit
