@@ -21,8 +21,9 @@ For those of you who want to setup on your own, following are the steps.
 
 - #### 3. Start PT Feeder
 
-   ** Note: PTF will not work if you have not configured your PT folder in hostsettings.json file**
-**   Please ensure that you have edited the hostsettings.json file as per instructions at [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json) before proceeding**
+**This is a mandatory step. PTF will not work if you did not configure your PT trading folder or if you did not register your Exchange API key using PTF telegram bot.   
+To do this , Please ensure that you have edited the hostsettings.json file as per instructions at [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json) before proceeding**
+
 
     Start the program by executing `dotnet pt-feeder.dll` or use [pm2](http://pm2.keymetrics.io/) to manage the process easily. A .json file to easily integrate it into pm2 is included in the release zip file.
 
