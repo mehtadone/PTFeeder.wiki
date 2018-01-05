@@ -2,6 +2,8 @@ Each PT Feeder license can be used with up to 4 Profit Trailer api keys. Each PT
 
 Your reseller will have provided you with a PT Feeder license key. This needs to be added into [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json). 
 
-Next you will need to associate your exchange api key with that PT Feeder license key. This can be done via the PT Feeder license bot [here](https://t.me/ptfeederlicensebot) and typing /manage.
+Next you will need to associate your exchange api key with that PT Feeder license key. This is the default_apiKey in your Profit Trailer application settings file and the same one your added to the Profit Trailer license bot. 
+
+This can be done via the PT Feeder license bot [here](https://t.me/ptfeederlicensebot) and typing /manage.
 
 Only then will PT Feeder start correctly. 
