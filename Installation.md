@@ -33,7 +33,7 @@ For those of you who want to setup on your own, following are the steps.
     4) Double click on the pt-feeder.bat file. You should see pt-feeder running
 
     If you are on linux and want to run PT-Feeder as a System service 
-    1) vi /etc/systemd/service/ptf.service
+    1) vi /etc/systemd/system/ptf.service
     2) Hit i key to get into insert mode and then paste the following
      `Description=PT-Feeder`
 
