@@ -1,4 +1,4 @@
-PT Feeder is an add-on to Profit Trailer. It works by running along side Profit Trailer. You need both running. 
+PT Feeder is an add-on to Profit Trailer. It works by running along side Profit Trailer. You need both running. Think of it as IFTTT for Profit Trailer. 
 
 PT Feeder automatically generates the following three files: 
 
