@@ -21,6 +21,9 @@ For those of you who want to setup on your own, following are the steps.
 
 - #### 3. Start PT Feeder
 
+   ** Note: PTF will not work if you have not configured your PT folder in hostsettings.json file**
+
+
     Start the program by executing `dotnet pt-feeder.dll` or use [pm2](http://pm2.keymetrics.io/) to manage the process easily. A .json file to easily integrate it into pm2 is included in the release zip file.
 
     If you are on windows. 
@@ -61,6 +64,8 @@ For those of you who want to setup on your own, following are the steps.
     
 
 - #### 4. Monitor PT Feeder
+
+    **You should be able to see the log file in logs folder**
 
     Now watch the log output, it will tell you a bit about what the program is doing. As soon as you hit Ctrl-C (PC) or CMD+C (macOS) the Program will stop. If you want to keep it running in the background, you can use [Screen](https://www.gnu.org/software/screen/manual/screen.html) or [tmux](https://github.com/tmux/tmux/wiki)
 
