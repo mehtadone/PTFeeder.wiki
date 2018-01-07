@@ -6,6 +6,7 @@
 * [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
 * [Upgrade Instructions](https://github.com/mehtadone/PTFeeder/wiki/Upgrade-Instructions)
 * [Changes to make](https://github.com/mehtadone/PTFeeder/wiki/Hints-and-Tips)
+* [Common Errors](https://github.com/mehtadone/PTFeeder/wiki/Common-errors)
 
 ### Configuration
 - [General](https://github.com/mehtadone/PTFeeder/wiki/Configuration)
