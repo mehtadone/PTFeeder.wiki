@@ -27,3 +27,28 @@ Most likley, you have entered your PT folder location in the wrong exchange path
 **7. Kestral Error
 
 This means the port in "ServerUrls" in hostsettings.json is already in use. Please change to another one and restart PT Feeder
+
+**8. ERROR: -1013, Filter failure: MIN_NOTIONAL**
+
+This is from the Profit Trailer announcement channel: 
+
+`It may seem that binance has increased their minimum amount needed to buy.`
+
+`Please change your BTC  in PAIRS.properties`
+`ALL_max_cost = 0.0022`
+
+`also in configuration.properties`
+`BTC_dust = 0.00205`
+
+`do this if you are receiving the min_notional error`
+
+`I am noticing that ETH dust level has also changed. `
+`Many ETH pairs on BINANCE now require:`
+`ALL_max_cost = 0.025 <- recommended`
+
+`also in configuration.properties`
+`ETH_dust = 0.0205`
+
+**9. Buy will exceed min_buy_balance. **
+
+Please read this [wiki](https://wiki.profittrailer.io/doku.php/pairs.properties) and see how min_buy_balance/min_buy_balance_percentage and max_cost/max_cost_percentage works. You settings are setup so you cannot make any further buys due to existing balance. 
