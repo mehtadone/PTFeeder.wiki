@@ -6,7 +6,7 @@ Your hostsettings.json or appsettings.json has some incorrect syntax in it. Copy
 
 **2. Api key errors.**
 
-Check that the correct api key is registered with the PT Feeder api bot. It needs to be the default_apikey from your application.properties in your PT installation directory. The key in hostsettings.json of PT feeder is the one given to you by your reseller. 
+Check that the correct api key is registered with the PT Feeder api bot. It needs to be the default_apikey from your application.properties in your PT installation directory. The key in hostsettings.json of PT feeder is the one given to you by your reseller. If you want to see the key it is checking for and what is authorised, set the minimal log level in hostsettings.json to "Debug" from "Information"
 
 **3. Sequence contains no element / Could not get BTC price change form all exchanges. returning a massive value so you end up in superbear error**
 
