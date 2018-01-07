@@ -18,7 +18,7 @@ THIS IS WHAT PT FEEDER DOES. Please read the wiki again and watch any youtube vi
 
 **5. How do I set up hodl coins?**
 
-Add your pair to ' "ExcludedPairs": "" in appsettings.json and restart PT Feeder. Wait for it create pairs.properties. No config will be generated for these pairs and default All_trading_enabled will be false so these coins will not be traded. 
+Add your pair to ' "ExcludedPairs": "" in appsettings.json and restart PT Feeder. For example, "ExcludedPairs": "XRP,LTC". Wait for it create pairs.properties. No config will be generated for these pairs and default All_trading_enabled will be false so these coins will not be traded. 
 
 **6. All my pairs are in watchmode**
 
