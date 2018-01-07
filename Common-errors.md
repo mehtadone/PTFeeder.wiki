@@ -23,3 +23,7 @@ Add your pair to ' "ExcludedPairs": "" in appsettings.json and restart PT Feeder
 **6. All my pairs are in watchmode**
 
 Most likley, you have entered your PT folder location in the wrong exchange path in hostsettings.json. If you want binance, then your PT folder location needs to go into "BinancePairsLocation" not "TrexPairsLocation"
+
+**7. Kestral Error
+
+This means the port in "ServerUrls" in hostsettings.json is already in use. Please change to another one and restart PT Feeder
