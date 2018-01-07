@@ -34,7 +34,7 @@ The same as PoloPairsLocation but for your Binance bots. (Optional, should be em
 
 #### HostName
 
-    "HostName": "BTC"
+    "HostName": "My PT-Feeder Bot1"
 
 The Name of your instance. When running multiple instances this helps to separate them in Telegram Messages.
 
