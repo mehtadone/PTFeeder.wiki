@@ -1,4 +1,4 @@
-### Offset Calculation up to version v1.3.3
+### Offset Calculation from to version v1.3.3 and above
 
 The offset calculation in version 1.3.3 and above is from an absolute number from your base, doesn't matter if its positive or negative. 
 
