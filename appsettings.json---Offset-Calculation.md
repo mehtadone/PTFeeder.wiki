@@ -1,4 +1,30 @@
-### Offset Calculation
+### Offset Calculation up to version v1.3.3
+
+The offset calculation in version 1.3.3 and above is from an absolute number from your base, doesn't matter if its positive or negative. 
+
+##### Offset Calculation Formula:
+
+`BuyValue + (BuyValue  * (BuyValueOffset/100))`
+
+Here are some examples:
+
+    BuyValue : "-10"
+    BuyValueOffset: "-10"
+    Result: -11 
+
+another one
+
+    BuyValue : "10"
+    BuyValueOffset: "-10"
+    Result: 9 
+
+and one more with a positive offset
+
+    BuyValue : "40"
+    BuyValueOffset: "10"
+    Result: 44 
+
+### Offset Calculation up to version v1.3.2
 
 From the documentation below you will find that the whole configuration is based on base values and calculated Offsets. Different values are modified that way depending on the situation of the market or single coins. To understand what values result from this, you need to understand the way they are calculated. 
 
