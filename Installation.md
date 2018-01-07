@@ -79,6 +79,35 @@ If you have done, the above 2 steps, you may start PT Feeder as follows. You can
 
     If you're using pm2 just start `pm2 monit` to monitor all your processes started with pm2 and see their console outputs.
 
+### Debian Users
+
+[Segmentation fault](Segmentation fault)
+
+For future reference, any debian users can use the following script to update their native .so files after building the natives as suggested in the dotnet issue:
+
+`#!/bin/bash`
+`IFS=$'\n'`
+`bin_dir=~/src/corefx/bin/Linux.x64.Debug/native`
+
+`#files=($(find $bin_dir -type f | sed -r 's/.*\/([^\/]+)/\1/g'))`
+`files=('System.Security.Cryptography.Native.OpenSsl.so')`
+
+`echo "[INFO ] Running updatedb"`
+`sudo updatedb`
+
+`for fn in ${files[@]}; do`
+    `echo "[INFO ] Updating File: $fn"`
+    `files=($(locate "$fn" | grep -E '^/usr'))`
+
+    `if [[ ${#files[@]} -lt 1 ]]; then`
+        `echo "[INFO ] No files found to replace."`
+    `else`
+        `for fn_target in ${files[@]}; do`
+            `echo "[INFO ] Replacing $fn_target"`
+            `sudo cp -fv "$bin_dir/$fn" "$fn_target"`
+        `done`
+    `fi`
+`done`
 
 ### Testing
 
