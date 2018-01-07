@@ -30,7 +30,7 @@ The following pre-requisites are **mandatory for PT-Feeder to work correctly**
 
 ***
 
-If you have done, the above 2 steps, you may start PT Feeder as follows
+If you have done, the above 2 steps, you may start PT Feeder as follows. You can also use pm2, screen or tmux
 
     Start the program by executing `dotnet pt-feeder.dll` or use [pm2](http://pm2.keymetrics.io/) to manage the process easily. A .json file to easily integrate it into pm2 is included in the release zip file.
 
