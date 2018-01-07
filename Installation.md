@@ -81,7 +81,7 @@ If you have done, the above 2 steps, you may start PT Feeder as follows. You can
 
 ### Debian Users
 
-[Segmentation fault](Segmentation fault)
+[Segmentation fault](https://github.com/mehtadone/PTFeeder/issues/22#issuecomment-355781839)
 
 For future reference, any debian users can use the following script to update their native .so files after building the natives as suggested in the dotnet issue:
 
