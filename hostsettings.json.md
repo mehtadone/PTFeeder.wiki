@@ -85,6 +85,13 @@ If this is set to `true`, then the `MinBuyBalance` value in appsettings.json wil
 
 The BotId and ChatId of your Telegram Bot if you are going to use one. PTF will notify you of market changes via this bot. Keep this secret.
 
+#### Test Mode (from version 1.3.3)
+
+    "TestMode": "true",
+
+If the test mode is set to true, then BTC_DOGE_trading_enabled = false, for all pairs. 
+
+
 ### Section: Serilog
 
     "Serilog": {
