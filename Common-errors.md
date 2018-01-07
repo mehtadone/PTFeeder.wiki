@@ -4,7 +4,7 @@ Common errors
 
 Your hostsettings.json or appsettings.json has some incorrect syntax in it. Copy the contents of the file into a site like [this](jsonlint.com) and see where it notices any errors. 
 
-**2. Api key errors. **
+**2. Api key errors.**
 
 Check that the correct api key is registered with the PT Feeder api bot. It needs to be the default_apikey from your application.properties in your PT installation directory. The key in hostsettings.json of PT feeder is the one given to you by your reseller. 
 
