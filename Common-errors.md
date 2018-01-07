@@ -1,4 +1,4 @@
-Common errors
+## Common errors
 
 **1. Anything that says "Bad Json"**
 
@@ -12,7 +12,7 @@ Check that the correct api key is registered with the PT Feeder api bot. It need
 
 Check that the timezone and time on your machine/vps is correct. PT uses your computer time to get prices from the exchange. If this is wrong, then the wrong prices will be queried from the exchange. 
 
-**4. PT Feeder is overriting my pairs.properites. **
+**4. PT Feeder is overriting my pairs.properites.**
 
 THIS IS WHAT PT FEEDER DOES. Please read the wiki again and watch any youtube videos on what it does. 
 
