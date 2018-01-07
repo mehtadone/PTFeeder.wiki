@@ -22,8 +22,8 @@ For those of you who want to setup on your own, following are the steps.
 - #### 3. Start PT Feeder
 
 **The following pre-requisites are mandatory for PT-Feeder to work correctly**
-1. You must configure the  [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json) file with the correct PT Trading folder path
-2. You must register your Exchange API with the PT Feeder Telegram Bot. 
+1. You must configure the  [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json) file with the correct PT Trading folder path. 
+2. You must register your Exchange API with the PT Feeder Telegram Bot. [How to register your PTF license with Telegram Bot](https://github.com/mehtadone/PTFeeder/wiki/How-to-register-PTF-License-with-PTF-Telegram-Bot)
 
 If you have done, the above 2 steps, you may start PT Feeder as follows
 
