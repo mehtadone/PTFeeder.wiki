@@ -12,3 +12,6 @@ The following are the resellers for PT Feeder. Please contact them if you are in
 
 ## [**Nawwo**](https://telegram.me/t1m3c) (Russian)
 [Telegram](https://telegram.me/t1m3c)
+
+## [**Nawwo**](https://telegram.me/shnitzelx) (Hebrew)
+[Telegram](https://telegram.me/shnitzelx)
