@@ -15,3 +15,6 @@ The following are the resellers for PT Feeder. Please contact them if you are in
 
 ## [**Shnitzelx**](https://telegram.me/shnitzelx) (Hebrew)
 [Telegram](https://telegram.me/shnitzelx)
+
+## [**Bit_Ben**](https://telegram.me/bit_ben) (German)
+[Telegram](https://telegram.me/bit_ben)
