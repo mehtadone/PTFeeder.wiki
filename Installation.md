@@ -32,43 +32,44 @@ The following pre-requisites are **mandatory for PT-Feeder to work correctly**
 
 If you have done, the above 2 steps, you may start PT Feeder as follows. You can also use pm2, screen or tmux
 
-    Start the program by executing `dotnet pt-feeder.dll` or use [pm2](http://pm2.keymetrics.io/) to manage the process easily. A .json file to easily integrate it into pm2 is included in the release zip file.
+Start the program by executing `dotnet pt-feeder.dll` or use [pm2](http://pm2.keymetrics.io/) to manage the process easily. A .json file to easily integrate it into pm2 is included in the release zip file.
 
-    If you are on windows. 
-    1) Please open notepad and write `dotnet pt-feeder.dll`.
-    2) Save this file as pt-feeder.bat
-    3) Copy this file into the folder where you extracted the contents of the ptf release zip file. 
-    4) Double click on the pt-feeder.bat file. You should see pt-feeder running
+####If you are on Windows 
 
-    If you are on linux and want to run PT-Feeder as a System service 
-    1) vi /etc/systemd/system/ptf.service
-    2) Hit i key to get into insert mode and then paste the following
-     `Description=PT-Feeder`
+Please make sure PTFeeder runs nicely without issues. You do that by opening a Command Prompt and navigate to the folder your PT Feeder is in. If you're not sure how to do this have a look at Google or this [this explanation](https://www.computerhope.com/issues/chusedos.htm).
 
-     `[Service]`
+Only if everything runs well you can create a Batch-File to have an easier option to start PTF in the future. Here's how you do that:
 
-     `WorkingDirectory=/profitbot/pt-feeder`
+1. Please open notepad and write `dotnet pt-feeder.dll`.
+2. Save this file as pt-feeder.bat
+3. Copy this file into the folder where you extracted the contents of the ptf release zip file. 
+4. Double click on the pt-feeder.bat file. You should see pt-feeder running
 
-     `ExecStart=/usr/bin/dotnet pt-feeder.dll`
+If you are on linux and want to run PT-Feeder as a System service 
 
-     `Type=Simple`
+1. vi /etc/systemd/system/ptf.service
+2. Hit i key to get into insert mode and then paste the following
 
-     `User=profitbot`
+     Description=PT-Feeder
 
-     `SyslogIdentifier=pt-feeder`
+     [Service]
+     WorkingDirectory=/profitbot/pt-feeder
+     ExecStart=/usr/bin/dotnet pt-feeder.dll
+     Type=Simple
+     User=profitbot
+     SyslogIdentifier=pt-feeder
      
-     `[Install]`
+     [Install]
+     WantedBy=multi-user.target
 
-     `WantedBy=multi-user.target`
-
-   3) Press the ESC key, and type `:wq!` to save and exit
+3. Press the ESC key, and type `:wq!` to save and exit
    
-   Please ensure that WorkingDirectory points to the folder you extracted ptf a
-   Please change the User= line above to match the name of the system user you will be using to run ptf
+Please ensure that WorkingDirectory points to the folder you extracted ptf a
+Please change the User= line above to match the name of the system user you will be using to run ptf
   
-   4) You can start and stop ptf now, using the following commands.
-      `sudo systemctl start ptf`
-      `sudo systemctl stop ptf`
+4. You can start and stop ptf now, using the following commands.
+      sudo systemctl start ptf
+      sudo systemctl stop ptf
     
 
 - #### 4. Monitor PT Feeder
