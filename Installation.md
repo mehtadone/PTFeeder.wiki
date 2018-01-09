@@ -3,7 +3,7 @@ PT Feeder runs on all major Operating Systems including but not only Windows, ma
 For those of you who want to setup on your own, following are the steps.
 
 - #### Install .Net for your Platform
-    Install .Net SDK (2.0.3 or later) for your Operating System . This is a mandatory pre-requisite
+    Install .Net SDK (2.0.3 or later) for your Operating System . **This is a mandatory pre-requisite**
 
 * [Instructions for Installing dotNET SDK for Linux](https://www.microsoft.com/net/learn/get-started/linuxredhat)
 OR
