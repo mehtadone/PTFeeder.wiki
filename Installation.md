@@ -3,11 +3,11 @@ PT Feeder runs on all major Operating Systems including but not only Windows, ma
 For those of you who want to setup on your own, following are the steps.
 
 - #### Install .Net for your Platform
-    Install .Net core (2.0.3 or later) for your Operating System . Version 2.0.0+ of the SDK is a prerequisite of PT Feeder. 
+    Install .Net SDK (2.0.3 or later) for your Operating System . This is a mandatory pre-requisite
 
-* [official Instructions by Microsoft for Linux](https://www.microsoft.com/net/learn/get-started/linuxredhat)
+* [Instructions for Installing dotNET SDK for Linux](https://www.microsoft.com/net/learn/get-started/linuxredhat)
 OR
-* [official Instructions by Microsoft for Windows](https://www.microsoft.com/net/learn/get-started/windows)
+* [Instructions for Installing dotNET SDK  Windows](https://www.microsoft.com/net/learn/get-started/windows)
 
 
 - #### 1. Install PT Feeder
