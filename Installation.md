@@ -38,6 +38,8 @@ For those of you who want to setup on your own, following are the steps.
 
     Please make sure PTFeeder runs nicely without issues. You do that by opening a Command Prompt and navigate to the folder your PT Feeder is in. If you're not sure how to do this have a look at Google or this [this explanation](https://www.computerhope.com/issues/chusedos.htm).
 
+    When you're in that folder simply start ptfeeder by running `dotnet pt-feeder.dll`
+
     Only if everything runs well you can create a Batch-File to have an easier option to start PTF in the future. Here's how you do that:
 
     1. Please open notepad and write `dotnet pt-feeder.dll`.
