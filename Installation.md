@@ -1,5 +1,7 @@
 PT Feeder runs on all major Operating Systems including but not only Windows, macOS and Linux. Follow these easy steps to get up and running PT Feeder. Be aware that you still need to configure it to your needs before you run it.
 
+**NOTE THAT YOU NEED AT LEAST 2GB OF RAM TO RUN BOTH PT AND PTF ON THE SAME MACHINE**
+
 For those of you who want to setup on your own, following are the steps.
 
 - #### Install .Net for your Platform
