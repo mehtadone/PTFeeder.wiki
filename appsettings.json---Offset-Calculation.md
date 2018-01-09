@@ -4,7 +4,7 @@ The offset calculation in version 1.3.3 and above is from an absolute number fro
 
 ##### Offset Calculation Formula:
 
-`BuyValue + (BuyValue  * (BuyValueOffset/100))`
+`BuyValue + (Absolute(BuyValue)/100 * BuyValueOffset)`
 
 Here are some examples:
 
