@@ -196,7 +196,7 @@ This gets translated to ALL_min_buy_volume
 
 #### MinBuyPrice
 
-    "MinBuyPrice": "150"
+    "MinBuyPrice": "0.0055"
 
 This gets translated to ALL_min_buy_price 
 
