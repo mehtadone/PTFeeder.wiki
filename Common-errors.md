@@ -51,4 +51,4 @@ This is from the Profit Trailer announcement channel:
 
 **9. Buy will exceed min_buy_balance. **
 
-Please read this [wiki](https://wiki.profittrailer.io/doku.php/pairs.properties) and see how min_buy_balance/min_buy_balance_percentage and max_cost/max_cost_percentage works. You settings are setup so you cannot make any further buys due to existing balance. You can make changes to these properties in [appsettings](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) for PT Feeder and restart PT Feeder 
+Please read this [wiki](https://wiki.profittrailer.io/doku.php/pairs.properties) and see how min_buy_balance/min_buy_balance_percentage and max_cost/max_cost_percentage works. You settings are setup so you cannot make any further buys due to existing balance. You can make changes to these properties in [appsettings](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) for PT Feeder and restart PT Feeder. Important properties to look at in PT Feeder appsettings are DcaMinBuyBalance, MinBuyBalance and MaxCost and UseMinBuyBalancePercentage and UserMaxCostPercentage in hostsettings.json
