@@ -1,5 +1,9 @@
 ### Offset Calculation from to version v1.3.3 and above
 
+**Moving from 1.3.2 or below to 1.3.3**
+
+You need to look at anything that has a negative Default value in the General section. Any offsets used later in the appsettings.json file need to be changed to go in the direction you wish to go. i.e If BuyValueOffset was 50 previously to go from -3 to -4.5, this will need to be change to -50 to go from -3 to -4.5
+
 The offset calculation in version 1.3.3 and above is from an absolute number from your base, doesn't matter if its positive or negative. 
 
 ##### Offset Calculation Formula:
