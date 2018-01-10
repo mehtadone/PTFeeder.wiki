@@ -17,4 +17,4 @@ PT Feeder decides what to put in these files from two places:
 
 You can add anything to the txt files and they will be copied over when PT Feeder spots a market change. 
 
-**Warning. If there are properties in these files that PT Feeder generates, then you will end up with these twice.  **
+**Warning. If there are properties in these files that PT Feeder generates, then you will end up with these twice.**  
