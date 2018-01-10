@@ -1,34 +1,34 @@
 ## Common errors
 
-**1. Anything that says "Bad Json"**
+#### 1. Anything that says "Bad Json"
 
 Your hostsettings.json or appsettings.json has some incorrect syntax in it. Copy the contents of the file into a site like [this](jsonlint.com) and see where it notices any errors. 
 
-**2. Api key errors.**
+#### 2. Api key errors.
 
 Check that the correct api key is registered with the PT Feeder api bot. It needs to be the default_apikey from your application.properties in your PT installation directory. The key in hostsettings.json of PT feeder is the one given to you by your reseller. If you want to see the key it is checking for and what is authorised, set the minimal log level in hostsettings.json to "Debug" from "Information"
 
-**3. Sequence contains no element / Could not get BTC price change form all exchanges. returning a massive value so you end up in superbear error**
+#### 3. Sequence contains no element / Could not get BTC price change form all exchanges. returning a massive value so you end up in superbear error
 
 Check that the timezone and time on your machine/vps is correct. PT uses your computer time to get prices from the exchange. If this is wrong, then the wrong prices will be queried from the exchange. 
 
-**4. PT Feeder is overriting my pairs.properites.**
+#### 4. PT Feeder is overriting my pairs.properites.
 
 THIS IS WHAT PT FEEDER DOES. Please read the wiki again and watch any youtube videos on what it does. 
 
-**5. How do I set up hodl coins?**
+#### 5. How do I set up hodl coins?
 
 Add your pair to ' "ExcludedPairs": "" in appsettings.json and restart PT Feeder. For example, "ExcludedPairs": "XRP,LTC". Wait for it create pairs.properties. No config will be generated for these pairs and default All_trading_enabled will be false so these coins will not be traded. 
 
-**6. All my pairs are in watchmode**
+#### 6. All my pairs are in watchmode
 
 Most likley, you have entered your PT folder location in the wrong exchange path in hostsettings.json. If you want binance, then your PT folder location needs to go into "BinancePairsLocation" not "TrexPairsLocation"
 
-**7. Kestral Error
+#### 7. Kestral Error
 
 This means the port in "ServerUrls" in hostsettings.json is already in use. Please change to another one and restart PT Feeder
 
-**8. ERROR: -1013, Filter failure: MIN_NOTIONAL**
+#### 8. ERROR: -1013, Filter failure: MIN_NOTIONAL
 
 This is from the Profit Trailer announcement channel: 
 
@@ -49,10 +49,22 @@ This is from the Profit Trailer announcement channel:
 `also in configuration.properties`
 `ETH_dust = 0.0205`
 
-**9. Buy will exceed min_buy_balance.**
+#### 9. Buy will exceed min_buy_balance.
 
 Please read this [wiki](https://wiki.profittrailer.io/doku.php/pairs.properties) and see how min_buy_balance/min_buy_balance_percentage and max_cost/max_cost_percentage works. 
 
 Your settings are setup so you cannot make any further buys due to existing balance. You can make changes to these properties in [appsettings](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) for PT Feeder and restart PT Feeder. 
 
 Important properties to look at in PT Feeder appsettings are DcaMinBuyBalance, MinBuyBalance and MaxCost and UseMinBuyBalancePercentage and UserMaxCostPercentage in hostsettings.json
+
+#### 10. Kestrel starting errors
+
+If you see errors like these...
+
+´´´
+Unable to bind to http://localhost:8083/ on the IPv4 loopback interface: 'Error -4092 EACCES permission denied'.
+Unable to bind to http://localhost:8083/ on the IPv6 loopback interface: 'Error -4092 EACCES permission denied'.
+Unable to start Kestrel.
+´´´
+
+...you have most likely changed the port in hostsettings.json to the same port your Profit Trailer is running on. This is not how it works. Leave this to the default for now or at least to a different port. This is for a future Web Interface and has nothing to do with connecting to PT.
