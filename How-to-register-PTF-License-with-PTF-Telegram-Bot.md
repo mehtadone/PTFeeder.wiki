@@ -5,5 +5,5 @@
 5. Enter the Exchange API key you want to add
 
 Notes:
-1) Only the primary Trading API key need to be added. You will find this in your application.properties file in Profit Trailer folder, with the key defautl_apiKey = XXXXXXXXXXXX
-2) You can add up to 4 Exchange API keys with 1 PT Feeder License
+1) You do not need to create a new API key, you will use the "Default" key from Profit Trailer. You will find this in your application.properties file in Profit Trailer folder, with the key default_apiKey = XXXXXXXXXXXX
+2) You can add up to 4 Exchange API keys with 1 PT Feeder License, if you wish to use PT Feeder on multiple bots. 
