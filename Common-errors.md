@@ -68,3 +68,7 @@ Unable to start Kestrel.
 ´´´
 
 ...you have most likely changed the port in hostsettings.json to the same port your Profit Trailer is running on. This is not how it works. Leave this to the default for now or at least to a different port. This is for a future Web Interface and has nothing to do with connecting to PT.
+
+#### 11. Could not get BTC price change from bittrex. Sequence contains no elements. Will try Polo next. 
+
+If you get a similar error to the above, this is normally becuase the time and the timezone is incorrect on your machine. Please check this and it should correspond to the location you or you VPS is in. This happens are PT Feeder is using this time to check the exchanges for prices, and if it is incorrect, it potentially could be asking for prices in the future. Exchanges then return nothing back. 
