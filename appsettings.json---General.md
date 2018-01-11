@@ -144,11 +144,6 @@ This is the base value of the DCA trailing profit. This is used for generation i
 
 This is the property that gets translated to min_buy_balance in dca.properties. If UseMinBuyBalancePercentage is set to true, this should be a percentage value.  
 
-#### DcaMaxCost
-
-    "DcaMaxCost": "0"
-
-This is the property that gets translated to max_cost in dca.properties. If UseMaxCostPercentage in hostsettings.json is set to true, then this should be a a percentage value. 
 
 #### DcaMaxCost
 
