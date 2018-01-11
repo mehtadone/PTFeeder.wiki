@@ -8,11 +8,11 @@ Your hostsettings.json or appsettings.json has some incorrect syntax in it. Copy
 
 Check that the correct api key is registered with the PT Feeder api bot. It needs to be the default_apikey from your application.properties in your PT installation directory. The key in hostsettings.json of PT feeder is the one given to you by your reseller. If you want to see the key it is checking for and what is authorised, set the minimal log level in hostsettings.json to "Debug" from "Information"
 
-#### 3. Sequence contains no element / Could not get BTC price change form all exchanges. returning a massive value so you end up in superbear error
+#### 3. Sequence contains no element / Could not get BTC price change from all exchanges. Returning a massive value so you end up in superbear error
 
 Check that the timezone and time on your machine/vps is correct. PT uses your computer time to get prices from the exchange. If this is wrong, then the wrong prices will be queried from the exchange. 
 
-#### 4. PT Feeder is overriting my pairs.properites.
+#### 4. PT Feeder is overwriting my pairs.properites.
 
 THIS IS WHAT PT FEEDER DOES. Please read the wiki again and watch any youtube videos on what it does. 
 
