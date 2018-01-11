@@ -14,7 +14,7 @@ If the price is lower than this maximum, then these offsets will apply. In the c
 
 `"MaxVolume": "200"`
 
-If the lower is lower than this maximum, then these offsets will apply. In the case above, anything lower than 200 BTC, this section will apply. Note that this over a 24 hour period. 
+If the volume is lower than this maximum, then these offsets will apply. In the case above, anything lower than 200 BTC, this section will apply. Note that this over a 24 hour period. 
 
 ### PriceTrendChange
 
