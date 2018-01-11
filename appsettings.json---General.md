@@ -83,13 +83,6 @@ These are pairs where no config is generated. The default list is made from coin
 
 These are pairs where coins are forced into sell only mode. 
 
-#### SomOnlyPairs
-
-    "SomOnlyPairs": "SAFEX,BNB,BTS,BTA,DAR,DRACO,SLING,CRYPT,DOGE,UNO,SC,INCNT,NAUT,SJCX,NOTE,TKN,TIME"
-
-These are pairs where coins are forced into sell only mode. 
-
-
 #### DcaExcluded
 
     "DcaExcluded": "XRP"
