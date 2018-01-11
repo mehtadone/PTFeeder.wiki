@@ -2,9 +2,9 @@
 
 **Moving from version 1.3.2 or below to 1.3.3 and above**
 
-We have changed how offsets work in order that they are simpler to understand. Versions up to 1.3.2 were more difficult to understand when calculating negative offsets, especially on negative values. With the new offset calculation method, if you want a negative number to move further away from zero, apply a negative offset. If you want it to move closer to zero, apply a positive offset. Same applies for positive values as you would expect. Move away from zero, apply a positive offset. Move closer to zero, apply a negative offset.
+We have changed how offsets work in order that they are simpler to understand. Versions up to 1.3.2 were more difficult to understand when calculating negative offsets, especially on negative values. With the new offset calculation method, if you want a negative number to move further away from zero, apply a negative offset. If you want it to move closer to zero, apply a positive offset. Same applies for positive values as you would expect. Move away from zero, apply a positive offset. To move closer to zero, apply a negative offset.
 
-For moving to 1.3.3 from 1.3.2, you need to look at any setting that has a **negative Default value** in the General section. Any offsets used later in the appsettings.json file need to be changed to go in the direction you wish to go. 
+For upgrading to 1.3.3 from 1.3.2 or before, you need to look at any setting that has a **negative Default value** in the General section. Any offsets used later in the appsettings.json file need to be changed to go in the direction you wish to go. 
 
 `e.g If BuyValueOffset was 50(%) previously to go from -3 to -4.5, this will need to be changed to -50 to go from -3 to -4.5`
 
