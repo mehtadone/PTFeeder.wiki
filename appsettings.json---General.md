@@ -125,23 +125,18 @@ This gets translated to ALL_max_buy_spread.
 
 This gets translated to ALL_min_profit. Only applicable if your sell strategy is HIGHBB.
 
+
+#### DcaTrailingBuy
+
+    "DcaTrailingBuy": "0.15"
+
+This is the base value of the DCA trailing buy. This is used for generation in dca.properties. Note that this is not pair specific.  
+
 #### DcaTrailingProfit
 
     "DcaTrailingProfit": "0.15"
 
 This is the base value of the DCA trailing profit. This is used for generation in dca.properties. Note that this is not pair specific.  
-
-#### DcaTrailingBuy
-
-    "DcaTrailingBuy": "0.15"
-
-This is the base value of the DCA trailing buy. This is used for generation in dca.properties. Note that this is not pair specific.  
-
-#### DcaTrailingBuy
-
-    "DcaTrailingBuy": "0.15"
-
-This is the base value of the DCA trailing buy. This is used for generation in dca.properties. Note that this is not pair specific.  
 
 #### DcaMinBuyBalance
 
