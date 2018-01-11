@@ -8,8 +8,8 @@ For those of you who want to setup on your own, following are the steps.
     Install .Net SDK (2.0.3 or later) for your Operating System . **This is a mandatory pre-requisite**
 
 * [Instructions for Installing dotNET SDK for Linux](https://www.microsoft.com/net/learn/get-started/linuxredhat)
-OR
 * [Instructions for Installing dotNET SDK  Windows](https://www.microsoft.com/net/learn/get-started/windows)
+* [Instructions for Installing dotNET SDK  MacOS](https://www.microsoft.com/net/learn/get-started/macos)
 
 
 - #### 1. Install PT Feeder
