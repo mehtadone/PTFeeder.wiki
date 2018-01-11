@@ -24,7 +24,7 @@ For those of you who want to setup on your own, following are the steps.
 
     __Important!__ Be sure to have your configuration set according to the documentation and your personal needs. 
 
-    **This is your responsibility!** Read all the documentation on the wiki. If you have questions, ask your reseller. The included example configuration is not meant to be running as is. It is written to show all possibilities of the tool and running as is will result in minimal buys. 
+    **This is your responsibility!** Read all the documentation on the wiki. If you have questions, ask your reseller. The included example configuration is **not meant to be running as is.** It is written to show all possibilities of the tool and running as is will result in minimal buys. 
 
 - #### 3. Start PT Feeder
 
@@ -84,7 +84,7 @@ For those of you who want to setup on your own, following are the steps.
 
    1. Download and install Node.js at from https://nodejs.org/en/
 
-   2. Start you Teminal and install PM2 by typing: sudo npm install pm2@latest -g
+   2. Start your Teminal and install PM2 by typing: sudo npm install pm2@latest -g
 
    3. When it is installed, in Terminal, navigate to your PT-Feeder folder (where you put it on YOUR Mac) by typing: cd and the folder adress i.e.: (cd /Profittrailer/PT-Feeder) 
 
