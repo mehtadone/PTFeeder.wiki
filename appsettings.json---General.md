@@ -29,9 +29,11 @@ This the strategy to use for buying and all values should be entered that relate
 
     "BuyValue": "30"
 
-This is the default value to base the BuyValueOffset off and is used for the ALL_buy_value property.  
+This is the default value to base the BuyValueOffset off and is used for the ALL_buy_value property. When moving from a positive to a negative BuyValue in the settings, you will need to change the sign of the BuyValueOffset to get the offset to move in the correct direction. **Don't forget to change it back once you change the BuyValue to positive again!** If you forget, your offset will move your BuyValue in the wrong direction. 
 
-**WARNING!** If a negative value is used for BuyValue you will need to reverse all occurrences of BuyValueOffset in the config! Since the actual buy value is calculated as BuyValue + BuyValue * BuyValueOffset/100, when using negative BuyValue, it will make the calculated value higher when using a negative offset and vice versa. 
+***
+
+**WARNING!** In version 1.3.2 or older, if a negative value is used for BuyValue you will need to reverse all occurrences of BuyValueOffset in the config! Since the actual buy value is calculated as BuyValue + BuyValue * BuyValueOffset/100, when using negative BuyValue, it will make the calculated value higher when using a negative offset and vice versa. 
 
 Example: 
 
@@ -41,13 +43,15 @@ BuyValueOffset: "-10"
 
 This will result in the calculated buy_value of -9 (because -10% of -10 is 1 and -10 plus 1 is -9) which is probably not what you want if you wanted to lower the value. Thus, for this to correctly work, you will have to swap the BuyValueOffset to +10 instead. 
 
-**Don't forget to change it back once you change the BuyValue to positive again!**
+***
+
+
 
 #### SellValue
 
     "SellValue": "1"
 
-This is the default value to base the SellValueOffset off and is used for the ALL_sell_value property. 
+This is the default value to base the SellValueOffset from, and is used for the ALL_sell_value property in PT. 
  
 #### DcaEnabled
 
