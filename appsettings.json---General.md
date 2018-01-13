@@ -31,12 +31,6 @@ This the strategy to use for buying and all values should be entered that relate
 
 This is the default value to base the BuyValueOffset off and is used for the ALL_buy_value property. When moving from a positive to a negative BuyValue in the settings, you will need to change the sign of the BuyValueOffset to get the offset to move in the correct direction. **Don't forget to change it back once you change the BuyValue to positive again!** If you forget, your offset will move your BuyValue in the wrong direction. 
 
-#### BuyValueLimit
-
-    "BuyValueLimit": "0"
-
-This is the default value to base the BuyValueLimitOffset off and is used for the ALL_buy_value_limit property. This is only used for Cross and Spread strategies and available from version 1.3.4 onwards.
-
 ***
 
 **WARNING!** In version 1.3.2 or older, if a negative value is used for BuyValue you will need to reverse all occurrences of BuyValueOffset in the config! Since the actual buy value is calculated as BuyValue + BuyValue * BuyValueOffset/100, when using negative BuyValue, it will make the calculated value higher when using a negative offset and vice versa. 
@@ -51,7 +45,11 @@ This will result in the calculated buy_value of -9 (because -10% of -10 is 1 and
 
 ***
 
+#### BuyValueLimit
 
+    "BuyValueLimit": "0"
+
+This is the default value to base the BuyValueLimitOffset off and is used for the ALL_buy_value_limit property. This is only used for Cross and Spread strategies and available from version 1.3.4 onwards.
 
 #### SellValue
 
