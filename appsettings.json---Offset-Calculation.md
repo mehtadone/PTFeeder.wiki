@@ -64,3 +64,7 @@ and one more with a positive offset
     Result: 44 (40 + 10% or 40 + (40 * (10/100))
 
 So please be careful especially when using a negative BuyValue as your offset work the other way around in comparison to using a positive BuyValue .
+
+## 0 Default
+
+One thing to note if that if you have a 0 default value, none of the above calculations will take effect as a percentage of 0 is 0. The only workaround for this at the moment is using a very very small number such as 0.001 and using an offset based on that. 
