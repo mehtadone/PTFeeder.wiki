@@ -1,8 +1,10 @@
 # Welcome
 
-## It's your first time with PT Feeder? 
+### It's your first time with PT Feeder? 
 
 Check our [Newcomer Checklist](https://github.com/mehtadone/PTFeeder/wiki/Newcomer-Checklist)
+
+Otherwise look through our navigation to the right and help yourself.
 
 ---
 
