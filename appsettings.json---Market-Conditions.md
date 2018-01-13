@@ -24,4 +24,4 @@ This is saying that if the minimum change of your base coin (e.g ETH or BTC) is 
 
 The above two are OR. If one OR the other is true, then this is the market condition. You can also use just one of these properties, if so desired. Just delete the property you do not wish to use. 
 
-The rest of the items can be anything from the [pairs offset list](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) or [DCA offset list](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---DCA-Offset-List). 
+The rest of the items can be anything from the [pairs offset list](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-List) or [DCA offset list](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---DCA-Offset-List). 
