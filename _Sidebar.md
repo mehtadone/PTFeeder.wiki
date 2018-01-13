@@ -1,5 +1,5 @@
 ### Intro  & Installation
-* [Introduction](https://github.com/mehtadone/PTFeeder/wiki)
+* [Start](https://github.com/mehtadone/PTFeeder/wiki)
 * [How Does it work](https://github.com/mehtadone/PTFeeder/wiki/How-does-it-work)
 * [Videos](https://github.com/mehtadone/PTFeeder/wiki/Videos)
 * [How to register PTF License using Telegram](https://github.com/mehtadone/PTFeeder/wiki/How-to-register-PTF-License-with-PTF-Telegram-Bot)
