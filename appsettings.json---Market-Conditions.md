@@ -16,7 +16,7 @@ In this example above we have:
 
   `"MaxTopCoinAverageChange": "-3"`
 
-This is saying that if the maximum change of the top coins from your configured exchanges is less than this max of -3% (e.g -5%), then we are in this market condition and will use the below offsets. The number of coins whose percentage price change is measured is configured in TopCurrenciesToCheck in the General Section of appsettings.json. 
+This is saying that if the maximum change of the top coins from your configured exchanges is less than this max of -3% (e.g -5%), then we are in this market condition and will use the below offsets. The number of coins whose percentage price change is measured is configured in TopCurrenciesToCheck in the [General Section](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) of appsettings.json. 
 
  `"MinBaseCoinPriceChange": "3",`
 
@@ -24,4 +24,4 @@ This is saying that if the minimum change of your base coin (e.g ETH or BTC) is 
 
 The above two are OR. If one OR the other is true, then this is the market condition. You can also use just one of these properties, if so desired. Just delete the property you do not wish to use. 
 
-The rest of the items can be anything from the pairs offset list or DCA offset list. 
+The rest of the items can be anything from the [pairs offset list](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) or [DCA offset list](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---DCA-Offset-List). 
