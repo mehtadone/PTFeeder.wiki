@@ -4,7 +4,9 @@
 
 Check our [Newcomer Checklist](https://github.com/mehtadone/PTFeeder/wiki/Newcomer-Checklist)
 
-## Important information
+---
+
+### General information
 
 PT Feeder is an authorised-add on to [Profit Trailer](https://profittrailer.io/pt/mehtadone/), one of the best crypto trading bots. 
 
