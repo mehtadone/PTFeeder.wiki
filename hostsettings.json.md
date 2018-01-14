@@ -44,11 +44,11 @@ The Name of your instance. When running multiple instances this helps to separat
 
 This is the license key for PT Feeder provided to you by your reseller. Note that you also need to register your API key that you use on your bot with the PT Feeder License bot on Telegram. See our [License Activation page](https://github.com/mehtadone/PTFeeder/wiki/License-Registration-and-Activation) about details here.
 
-#### ServerUrls
+#### ServerUrls (leave default)
 
-    "ServerUrls": "http://localhost:5010;http://123.456.78.9:5010",
+    "ServerUrls": "http://localhost:5010",
 
-This needs to contain IP addresses or localhosts in URL format including a port where PTF starts its Webserver. This is not used but will later be used for monitoring. Select a free port and add your localhost and/or external to start the Server for. Important: Domain names won't work here thought they will work to access the server. When running multiple instances change the ports for every instance.
+This is for later use and currently not used. Please leave the defaults in there. In the rare cased where this port (5010) is used on the system just change it to whatever free port.
 
 #### MarketConditionCheckInMinutes
 
