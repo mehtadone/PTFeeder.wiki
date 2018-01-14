@@ -6,8 +6,8 @@
 
 
 ### Installation
-* 1. [License Activation](https://github.com/mehtadone/PTFeeder/wiki/License-Registration-and-Activation)
-* 2. [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
+1. [License Activation](https://github.com/mehtadone/PTFeeder/wiki/License-Registration-and-Activation)
+2. [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
   * Windows
   * Linux 
   * macOS
