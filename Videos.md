@@ -3,6 +3,8 @@
 ## From [**CryptoProfitBot**](https://cryptoprofitbot.com/) 
 
 [PT Feeder Part 1](https://www.youtube.com/watch?v=YwtS9gg2IpQ)
+[![PT Feeder Part 1](https://img.youtube.com/vi/YwtS9gg2IpQ/0.jpg)](https://www.youtube.com/watch?v=YwtS9gg2IpQ)
+
 
 [PT Feeder Part 2](https://www.youtube.com/watch?v=BZyrnAKbDgY)
 
