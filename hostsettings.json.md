@@ -42,7 +42,7 @@ The Name of your instance. When running multiple instances this helps to separat
 
     "LicenseKey": "XXXX-XXXX-XXXX-XXXX"
 
-This is the license key for PT Feeder provided to you by your reseller. 
+This is the license key for PT Feeder provided to you by your reseller. Note that you also need to register your API key that you use on your bot with the PT Feeder License bot on Telegram. See our [License Activation page](https://github.com/mehtadone/PTFeeder/wiki/License-Registration-and-Activation) about details here.
 
 #### ServerUrls
 
