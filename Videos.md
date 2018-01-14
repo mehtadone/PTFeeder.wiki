@@ -1,5 +1,3 @@
-## Here are various videos about PT Feeder
-
 [CryptoProfitBit](https://cryptoprofitbot.com), the Crew selling and supporting PT Feeder did some videos. Here they are.
 
 #### PT Feeder Part 1
