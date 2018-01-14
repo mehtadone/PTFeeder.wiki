@@ -1,6 +1,6 @@
 Each of the following section are optional. If you do not need them, you can remove any section or grouping but be sure to keep the json format. You can copy and paste the contents of the appsettings.json file to [this site](https://jsonformatter.curiousconcept.com/) to make sure it is correct. 
 
-Remember as with anything in the appsettings.json, the sections in each grouping are checked sequentially in order, so if the first one that matches, then it will only use that group. 
+Remember as with anything in the appsettings.json, the sections in each grouping are checked sequentially in order, so the first group that matches will be the group settings that are used. 
 
 Below are the criteria for each section to be true. For each of the section, you can add any property from the offset list. You can also add as many sections in each grouping as you like. 
 
