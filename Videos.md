@@ -1,11 +1,13 @@
 ## Here are various videos about PT Feeder
 
-## From [**CryptoProfitBot**](https://cryptoprofitbot.com/) 
+#### From [**CryptoProfitBot**](https://cryptoprofitbot.com/) 
 
-[PT Feeder Part 1](https://www.youtube.com/watch?v=YwtS9gg2IpQ)
+*PT Feeder Part 1*
 [![PT Feeder Part 1](https://img.youtube.com/vi/YwtS9gg2IpQ/0.jpg)](https://www.youtube.com/watch?v=YwtS9gg2IpQ)
 
+*PT Feeder Part 2*
+[![PT Feeder Part 2](https://img.youtube.com/vi/BZyrnAKbDgY/0.jpg)](https://www.youtube.com/watch?v=BZyrnAKbDgY)
 
-[PT Feeder Part 2](https://www.youtube.com/watch?v=BZyrnAKbDgY)
+*CPB - More PTF Discussion and strategy talk*
+[![CPB - More PTF Discussion and strategy talk](https://img.youtube.com/vi/gh-imYaHCRY/0.jpg)](https://www.youtube.com/watch?v=gh-imYaHCRY)
 
-[CPB - More PTF Discussion and strategy talk](https://www.youtube.com/watch?v=gh-imYaHCRY)
