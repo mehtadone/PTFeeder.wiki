@@ -4,6 +4,10 @@
 
 Check our [Newcomer Checklist](https://github.com/mehtadone/PTFeeder/wiki/Newcomer-Checklist)
 
+### Getting an Error somehwere?
+
+We have a list of [Commmon Errors](https://github.com/mehtadone/PTFeeder/wiki/Common-errors) - check this page out.
+
 Otherwise look through our navigation to the right and help yourself.
 
 ---
