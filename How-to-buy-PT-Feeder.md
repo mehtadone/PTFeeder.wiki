@@ -7,20 +7,22 @@ The following are the resellers for PT Feeder. Please contact them if you are in
 
 [Website](https://cryptoprofitbot.com/)
 
-## **[Gio](https://telegram.me/cnarbro)** (Korean)
+## International Resellers
+
+## 🇰🇷[Gio](https://telegram.me/cnarbro) (Korean)
 [Telegram](https://telegram.me/cnarbro)
 
-## [**Nawwo**](https://telegram.me/t1m3c) (Russian)
+## 🇷🇺 [Nawwo](https://telegram.me/t1m3c) (Russian)
 [Telegram](https://telegram.me/t1m3c)
 
-## [**Shnitzelx**](https://telegram.me/shnitzelx) (Hebrew)
+## 🇮🇱 [Shnitzelx](https://telegram.me/shnitzelx) (Hebrew)
 [Telegram](https://telegram.me/shnitzelx)
 
-## [**Bit_Ben**](https://telegram.me/bit_ben) (German)
+## 🇩🇪 [Bit_Ben](https://telegram.me/bit_ben) (German)
 [Telegram](https://telegram.me/bit_ben)
 
-## [**ZenPierre**](https://t.me/joinchat/EkAjxUnidZe4zJnI_emO3g) (French)
+## 🇫🇷 [ZenPierre](https://t.me/joinchat/EkAjxUnidZe4zJnI_emO3g) (French)
 [Telegram](https://t.me/joinchat/EkAjxUnidZe4zJnI_emO3g)
 
-## [**Billy Wu**](https://t.me/ProfitTrailerFeeder) (Chinese)
+## 🇨🇳 [Billy Wu](https://t.me/ProfitTrailerFeeder) (Chinese)
 [Telegram](https://t.me/ProfitTrailerFeeder)
