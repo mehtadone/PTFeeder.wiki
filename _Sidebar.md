@@ -3,7 +3,7 @@
 * __[Newcomer Checklist](https://github.com/mehtadone/PTFeeder/wiki/Newcomer-Checklist)__
 * [How Does it work](https://github.com/mehtadone/PTFeeder/wiki/How-does-it-work)
 * [Videos](https://github.com/mehtadone/PTFeeder/wiki/Videos)
-* [How to register PTF License using Telegram](https://github.com/mehtadone/PTFeeder/wiki/How-to-register-PTF-License-with-PTF-Telegram-Bot)
+* __[License Activation](https://github.com/mehtadone/PTFeeder/wiki/How-to-register-PTF-License-with-PTF-Telegram-Bot)__
 * [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
 * [Upgrade Instructions](https://github.com/mehtadone/PTFeeder/wiki/Upgrade-Instructions)
 * [Changes to make](https://github.com/mehtadone/PTFeeder/wiki/Hints-and-Tips)
