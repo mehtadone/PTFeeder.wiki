@@ -15,7 +15,7 @@ It's an Addon for Profit Trailer. What it basically does is generating settings 
 
 ### Ok, I have all of that. What do I do now?
 
-You need to register your Exchange API Key with Profit Trailer __AND__ PT-Feeder. This is done through Telegram bots. After you have done so for PT head to [this](https://github.com/mehtadone/PTFeeder/wiki/How-to-register-PTF-License-with-PTF-Telegram-Bot) page for instructions on how to do it for PT Feeder. Again: This needs to done with your PT License for PT and your PTF License for PTF. Both with the same API Key. This is important.
+You need to register your Exchange API Key with Profit Trailer __AND__ PT-Feeder. This is done through Telegram bots. After you have done so for PT head to [this](https://github.com/mehtadone/PTFeeder/wiki/Newcomer-Checklist) page for instructions on how to do it for PT Feeder. Again: This needs to done with your PT License for PT and your PTF License for PTF. Both with the same API Key. This is important.
 
 ### Got my API Key and License activated. What now?
 
