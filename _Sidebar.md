@@ -17,7 +17,6 @@
 
 ### Configuration
 * [General](https://github.com/mehtadone/PTFeeder/wiki/Configuration)
-* [Licensing](https://github.com/mehtadone/PTFeeder/wiki/Licensing)
 * [Hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json)
 * [Offset calculation](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-Calculation)
 * [Trailing volatility calculation](https://github.com/mehtadone/PTFeeder/wiki/Trailing-Volatility)
