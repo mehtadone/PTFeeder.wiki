@@ -2,7 +2,7 @@
 * [Home](https://github.com/mehtadone/PTFeeder/wiki)
 * [How to buy](https://github.com/mehtadone/PTFeeder/wiki/How-do-I-get-it%3F)
 * __[Newcomer Checklist](https://github.com/mehtadone/PTFeeder/wiki/Newcomer-Checklist)__
-* [How Does it work](https://github.com/mehtadone/PTFeeder/wiki/How-does-it-work)
+* [How PT-Feeder works](https://github.com/mehtadone/PTFeeder/wiki/How-does-it-work)
 * [Videos](https://github.com/mehtadone/PTFeeder/wiki/Videos)
 
 ### Installation
