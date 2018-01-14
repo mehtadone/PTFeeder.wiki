@@ -6,11 +6,11 @@
 * [Videos](https://github.com/mehtadone/PTFeeder/wiki/Videos)
 
 ### Installation
-1. [License Activation](https://github.com/mehtadone/PTFeeder/wiki/License-Registration-and-Activation)
-2. [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
-  * Windows
-  * Linux 
-  * macOS
+* [License Activation](https://github.com/mehtadone/PTFeeder/wiki/License-Registration-and-Activation)
+* [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
+  - Windows
+  - Linux 
+  - macOS
 
 ### Problem Solving
 * [Common Errors](https://github.com/mehtadone/PTFeeder/wiki/Common-errors)
