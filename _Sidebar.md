@@ -1,12 +1,18 @@
-### Intro  & Installation
+### General
 * [Home](https://github.com/mehtadone/PTFeeder/wiki)
 * __[Newcomer Checklist](https://github.com/mehtadone/PTFeeder/wiki/Newcomer-Checklist)__
 * [How Does it work](https://github.com/mehtadone/PTFeeder/wiki/How-does-it-work)
 * [Videos](https://github.com/mehtadone/PTFeeder/wiki/Videos)
-* __[License Activation](https://github.com/mehtadone/PTFeeder/wiki/License-Registration-and-Activation)__
-* [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
-* [Upgrade Instructions](https://github.com/mehtadone/PTFeeder/wiki/Upgrade-Instructions)
-* [Changes to make](https://github.com/mehtadone/PTFeeder/wiki/Hints-and-Tips)
+
+
+### Installation
+* 1. [License Activation](https://github.com/mehtadone/PTFeeder/wiki/License-Registration-and-Activation)
+* 2. [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
+  * Windows
+  * Linux 
+  * macOS
+
+### Problem Solving
 * [Common Errors](https://github.com/mehtadone/PTFeeder/wiki/Common-errors)
 
 ### Configuration
@@ -15,11 +21,13 @@
 - [Hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json)
 - [Offset calculation](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-Calculation)
 - [Trailing volatility calculation](https://github.com/mehtadone/PTFeeder/wiki/Trailing-Volatility)
-- [Appsettings.json - general section](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) 
-- [Appsettings.json - market conditions](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Market-Conditions)
-- [Appsettings.json - dca offsets](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---DCA-Offset-List)
-- [Appsettings.json - offset groups](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-Groups)
-- [Appsettings.json - pair offsets](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-List)
+- __appsettings.json__
+  - [General section](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) 
+  - [Market conditions](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Market-Conditions)
+  - [DCA offsets](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---DCA-Offset-List)
+  - [Offset groups](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-Groups)
+  - [Pair offsets](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-List)
+
 - [Market configs](https://github.com/mehtadone/PTFeeder/wiki/Market-Configs) 
 
 ### How do I get it
