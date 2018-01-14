@@ -1,6 +1,12 @@
+This is how you activate your PT Feeder License.
+
+__Important note__: Be aware that for PT Feeder running it also needs an activated and running Profit Trailer. You need to activate both ony our API keys. So for every Profit Trailer you want to feed with PT Feeder your PT Feeder License needs to be activated on the default key of that Profit Trailer. You can activate up to 4 API Keys with one PT Feeder License.
+
+Activation works via Telegram. This is an automated process.
+
 1. Open a chat message with PT Feeder Telegram bot [https://t.me/ptfeederlicensebot](https://t.me/ptfeederlicensebot)
 2. Type `/manage`
-3. Bot will ask you for your PTF License. 
+3. The Bot will ask you for your PTF License. 
 4. If your PTF license was entered correctly, Bot will give you 3 options 1. List keys 2. Add API key 3. Remove API Key. Choose option 2. Add API key
 5. Enter the Exchange API key you want to add
 
