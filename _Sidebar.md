@@ -24,8 +24,7 @@
 * __appsettings.json__
   - [General section](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---General) 
   - [Market conditions](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Market-Conditions)
-  - [DCA offsets](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---DCA-Offset-List)
   - [Offset groups](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-Groups)
+  - [DCA offsets](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---DCA-Offset-List)
   - [Pair offsets](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-List)
-
-- [Market configs](https://github.com/mehtadone/PTFeeder/wiki/Market-Configs) 
+* [Market Folders](https://github.com/mehtadone/PTFeeder/wiki/Market-Folders) 
