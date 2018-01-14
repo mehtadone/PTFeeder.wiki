@@ -1,4 +1,4 @@
-Each of the following offsets are optional. They can be added ONLY be applied to the market condition section as DCA is not pair specific. They are written to the DCA.properties files. 
+Each of the following offsets are optional. They can ONLY be applied to the market condition section as DCA is not pair specific. They are written to the DCA.properties files. 
 
 ## DCA Specific Offsets. 
 
