@@ -77,8 +77,8 @@ Most likely your Timezone setting on your system is off and/or your Time is not 
 
 If you're seeing an error like this:
 
-```[00:35:18 ERR] Could not read api key to validate license: Could not find a part of the path 'C:\pt\vps\pt\polo\application.properties```
+    [00:35:18 ERR] Could not read api key to validate license: Could not find a part of the path 'C:\pt\vps\pt\polo\application.properties
 
 This is because you forgot to escape your backslashes. On windows the path to your PT in hostsettings.json needs to have double backslashes like:
 
-```"PoloPairsLocation": "C:\\pt\\vps\\pt\\polo\\trading",```
+    "PoloPairsLocation": "C:\\pt\\vps\\pt\\polo\\trading",
