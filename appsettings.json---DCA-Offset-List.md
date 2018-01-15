@@ -1,6 +1,6 @@
 Each of the following offsets are optional. They can ONLY be applied to the market condition section as DCA is not pair specific. They are written to the DCA.properties files. 
 
-**Note that if you have DCAEnabled as false anywhere in your appsettings.json, your DCAEnabled will be false. **
+**Note that if you have DCAEnabled as false anywhere in your appsettings.json, your DCAEnabled will be false.**
 
 ## DCA Specific Offsets. 
 
