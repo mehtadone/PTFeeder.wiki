@@ -11,6 +11,7 @@
   - Windows
   - Linux 
   - macOS
+* [Update PTF to new version](https://github.com/mehtadone/PTFeeder/wiki/Updating-PT-Feeder)
 
 ### Problem Solving
 * [Common Errors](https://github.com/mehtadone/PTFeeder/wiki/Common-errors)
