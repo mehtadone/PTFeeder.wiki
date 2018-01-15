@@ -12,4 +12,6 @@ Whenever a new version comes out you need to care about updating your PT Feeder.
 
 Please follow this process thoroughly.
 
-Note: On rare occasions, it might be good to delete the database file/folder when upgrading. You should find a note to that on the Release page if this is the case.
+### Additional Note
+
+On rare occasions, it might be good to delete the database file/folder when upgrading. You should find a note to that on the Release page if this is the case.
