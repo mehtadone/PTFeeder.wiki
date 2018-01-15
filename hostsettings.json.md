@@ -20,6 +20,12 @@ The Host section is the first one containing these variables:
 
 The path to the location of your Bittrex `trading` folder. The folder where `pairs.properties` is located. (Optional, should be empty if you're not running a bot on Bittrex). Note that windows path will need \\, for example `C:\\Users\\HeMan\\Desktop\\trex\\PT\\trading`
 
+__This is optional:__
+
+You can now set the path to your application.properties file separately from the Pairs location. Just in case you need it. If you don't know if you need it then you most likely won't.
+
+    "TrexApplicationPropertiesLocation": "/wherever/you/want/your/application.properties"
+
 #### PoloPairsLocation
 
     "PoloPairsLocation": "/opt/bot/polo/trading"
