@@ -72,3 +72,13 @@ Unable to start Kestrel.
 #### 11. Could not get BTC price change from bittrex. Sequence contains no elements. Will try Polo next. 
 
 Most likely your Timezone setting on your system is off and/or your Time is not in Sync. Please check that your system Timezone is set to the Timezone you live in. To get a reliable Time Sync on Windows, check out this [freeware tool](http://www.timesynctool.com/).
+
+### 12. Errors with the Path to your Profit Trailer
+
+If you're seeing an error like this:
+
+```[00:35:18 ERR] Could not read api key to validate license: Could not find a part of the path 'C:\pt\vps\pt\polo\application.properties```
+
+This is because you forgot to escape your backslashes. On windows the path to your PT in hostsettings.json needs to have double backslashes like:
+
+```"PoloPairsLocation": "C:\\pt\\vps\\pt\\polo\\trading",```
