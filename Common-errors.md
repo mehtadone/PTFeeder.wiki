@@ -71,4 +71,4 @@ Unable to start Kestrel.
 
 #### 11. Could not get BTC price change from bittrex. Sequence contains no elements. Will try Polo next. 
 
-If you get a similar error to the above, this is normally becuase the time and the timezone is incorrect on your machine. Please check this and it should correspond to the location you or you VPS is in. This happens are PT Feeder is using this time to check the exchanges for prices, and if it is incorrect, it potentially could be asking for prices in the future. Exchanges then return nothing back. 
+Most likely your Timezone setting on your system is off and/or your Time is not in Sync. Please check that your system Timezone is set to the Timezone you live in. To get a reliable Time Sync on Windows, check out this [freeware tool](http://www.timesynctool.com/).
