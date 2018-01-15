@@ -1,6 +1,14 @@
 Each of the following offsets are optional. They can ONLY be applied to the market condition section as DCA is not pair specific. They are written to the DCA.properties files. 
 
+**Note that if you have DCAEnabled as false anywhere in your appsettings.json, your DCAEnabled will be false. **
+
 ## DCA Specific Offsets. 
+
+### DcaEnabled
+
+`"DcaEnabled": "50"`
+
+DCAEnabled can be an offset value, so something like 50 to increase the trigger by 50%. It can also be true or false. Note that if any of your DCAEnabled are set to false, then DCAEnabled will be false. 
 
 ### DcaMaxBuySpreadOffset
 
