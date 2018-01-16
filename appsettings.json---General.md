@@ -159,7 +159,7 @@ This is the property that gets translated to min_buy_balance in dca.properties. 
 
     "DcaMaxCost": "0"
 
-This is the property that gets translated to max_cost in dca.properties. If UseMaxCostPercentage in hostsettings.json is set to true, then this should be a percentage value. 
+This is the property that gets translated to max_cost in dca.properties. 
 
 #### DcaMaxBuyTimes
 
