@@ -81,6 +81,12 @@ This is the property that gets translated to ALL_max_trading_pairs.
 
 These are pairs where no config is generated. The default list is made from coins that are or will be delisted from Bittrex. 
 
+#### EnabledPairsOnly
+
+    "EnabledPairsOnly": "ETH,LTC"
+
+Basically the opposite of ExcludedPairs. Pairs here will be the only ones generated configuration for. If you use Excluded Pairs at the same time, pairs on the list of excluded pairs will not be enabled (Excluded has precedence). If you want to have pairs on SomOnlyPairs and you use the EnabledPairsOnly feature you need to enable them on this list first before you can use them on SomOnlyPairs
+
 #### SomOnlyPairs
 
     "SomOnlyPairs": "SAFEX,BNB,BTS,BTA,DAR,DRACO,SLING,CRYPT,DOGE,UNO,SC,INCNT,NAUT,SJCX,NOTE,TKN,TIME"
