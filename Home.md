@@ -2,7 +2,7 @@
 
 Check our [Newcomer Checklist](https://github.com/mehtadone/PTFeeder/wiki/Newcomer-Checklist)
 
-### Getting an Error somehwere?
+### Getting an Error somewhere?
 
 We have a list of [Commmon Errors](https://github.com/mehtadone/PTFeeder/wiki/Common-errors) - check this page out.
 
