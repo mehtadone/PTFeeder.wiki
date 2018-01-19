@@ -59,7 +59,7 @@ This is the default value to base the SellValueOffset from, and is used for the 
  
 #### DcaEnabled
 
-    "DcaEnabled": "false"
+    "DcaEnabled": "false" /  "DcaEnabled": "-3"
 
 This is the default value for DCA enabled. False always takes precedence, so if any value is false, DCA Enabled will always be false. It is translated to the ALL_DCA_enabled property. This can also be a negative value to trigger DCA after a percentage drop of price. The corresponding offset is DcaEnabled. 
 
