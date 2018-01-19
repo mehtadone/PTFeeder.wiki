@@ -9,6 +9,7 @@ __Note:__ You can install PT and PTF either on your local Windows or on a Window
 - Windows (ideally 64bit)
 - At least 2GB RAM
 - .NET SDK
+- A solid Text Editor. Best practice is to use [Notepad++](https://notepad-plus-plus.org/) or [Atom](https://atom.io) on Windows
 
 ## Start the installation
 
