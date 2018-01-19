@@ -35,7 +35,7 @@ For those of you who want to setup on your own, following are the steps.
     ***
 
     1. You must configure the  [hostsettings.json](https://github.com/mehtadone/PTFeeder/wiki/hostsettings.json) file with the correct PT Trading folder path. 
-    2. You must register your Exchange API with the PT Feeder Telegram Bot. [How to register your PTF license with Telegram Bot](https://github.com/mehtadone/PTFeeder/wiki/How-to-register-PTF-License-with-PTF-Telegram-Bot)
+    2. You must register your Exchange API with the PT Feeder Telegram Bot. [How to activate your license](https://github.com/mehtadone/PTFeeder/wiki/How-to-register-PTF-License-with-PTF-Telegram-Bot)
 
     ***
 
