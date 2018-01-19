@@ -1,4 +1,4 @@
-## Common errors
+Here's a list of frequently appearing errors and some explanation and help added to it.
 
 #### 1. Anything that says "Bad Json"
 
