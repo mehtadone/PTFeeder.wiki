@@ -103,12 +103,6 @@ The BotId and ChatId of your Telegram Bot if you are going to use one. PTF will 
 
 If the test mode is set to true, then BTC_DOGE_trading_enabled = false, for all pairs. 
 
-#### TurnsToRegenerateFiles (from version 1.3.5)
-
-    "TurnsToRegenerateFiles": "5",
-
-PT Feeder checks to see if market conditions have changed every MarketConditionCheckInMinutes mins and changes the PT properties files if it notices a change. In this time, the coin trend may have changed so you want to create the file regardless. This is how many times the market condition should be checked, and given no changes, generates the properties files regardless. If this property isn't set, the default is 5. 
-
 ### Section: Serilog
 
     "Serilog": {
