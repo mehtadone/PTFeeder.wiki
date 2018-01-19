@@ -43,7 +43,7 @@ If everything runs well hit ```CTRL + C``` to shut down PT-Feeder again.
 
 **Only continue if everything went well so far. If you get any errors you need to solve them first.**
 
-#### Create a Batchfile to start easily
+#### Run the .bat File for ease of use
 
 Use Notepad++ or any other Text editor that you selected earlier and create a new file. Put this inside the file:
 
