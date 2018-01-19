@@ -18,7 +18,7 @@ Offsets the default Cost and gets translated to XXX-XXX_max_cost or XXX-XXX_max_
 
 `"DcaEnabled": "-5" / "DcaEnabled": "false"` 
 
-Offsets the default DcaEnabled if the value is a number or it can be true or false. If it is true or false, and there is another offset which is also true or false, then false always takes precedence. It gets translated to XXX-XXX_DCA_enabled. 
+Offsets the default DcaEnabled if the value is a number or it can be true or false. This is why this one is NOT called offset, as it can be a simple replace or an offset depending if its a number or true/false. If it is true or false, and there is another offset which is also true or false, then false always takes precedence. It gets translated to XXX-XXX_DCA_enabled. 
 
 ### MaxBuySpreadOffset
 
