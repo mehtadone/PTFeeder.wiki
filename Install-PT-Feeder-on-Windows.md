@@ -45,8 +45,8 @@ If everything runs well hit ```CTRL + C``` to shut down PT-Feeder again.
 
 Use Notepad++ or any other Text editor that you selected earlier and create a new file. Put this inside the file:
 
-   dotnet pt-feeder.dll
-   PAUSE
+    dotnet pt-feeder.dll
+    PAUSE
 
 Both lines should go into that file. Now save it to the folder where PT Feeder is in. Name it something like pt-feeder.bat. You just need to double click that file now to start the Feeder.
 
