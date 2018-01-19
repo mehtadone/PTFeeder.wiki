@@ -8,7 +8,7 @@
 ### Installation
 * [License Activation](https://github.com/mehtadone/PTFeeder/wiki/License-Registration-and-Activation)
 * [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
-  - Windows
+  - [Windows](https://github.com/mehtadone/PTFeeder/wiki/Install-PT-Feeder-on-Windows)
   - Linux 
   - macOS
 * [Update PTF to new version](https://github.com/mehtadone/PTFeeder/wiki/Updating-PT-Feeder)
