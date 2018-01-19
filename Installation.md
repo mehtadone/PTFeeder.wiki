@@ -1,4 +1,4 @@
-If you're a Windows User find our new Windows specified Installation Page here
+### [If you're a Windows User find our new Windows specified Installation Page here](https://github.com/mehtadone/PTFeeder/wiki/Install-PT-Feeder-on-Windows)
 
 PT Feeder runs on all major Operating Systems including but not only Windows, macOS and Linux. Follow these easy steps to get up and running PT Feeder. Be aware that you still need to configure it to your needs before you run it.
 
