@@ -12,5 +12,5 @@ The following are the resellers for PT Feeder. Please contact them if you are in
 - 🇷🇺 [Nawwo](https://telegram.me/t1m3c) (Russian) → [Telegram](https://telegram.me/t1m3c)
 - 🇮🇱 [Shnitzelx](https://telegram.me/shnitzelx) (Hebrew) → [Telegram](https://telegram.me/shnitzelx)
 - 🇩🇪 [Bit_Ben](https://telegram.me/bit_ben) (German) → [Telegram](https://telegram.me/bit_ben)
-- 🇫🇷 [ZenPierre](https://t.me/joinchat/EkAjxUnidZe4zJnI_emO3g) (French) → [Telegram](https://t.me/joinchat/EkAjxUnidZe4zJnI_emO3g)
+- 🇫🇷 [ZenPierre](https://discord.gg/cQ5CX8e) (French) → [Discord](https://discord.gg/cQ5CX8e)
 - 🇨🇳 [Billy Wu](https://t.me/ProfitTrailerFeeder) (Chinese) → [Telegram](https://t.me/ProfitTrailerFeeder)
