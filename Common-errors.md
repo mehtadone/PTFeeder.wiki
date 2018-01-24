@@ -2,7 +2,7 @@ Here's a list of frequently appearing errors and some explanation and help added
 
 #### 1. Anything that says "Bad Json"
 
-Your hostsettings.json or appsettings.json has some incorrect syntax in it. Copy the contents of the file into a site like [this](jsonlint.com) and see where it notices any errors. 
+Your hostsettings.json or appsettings.json has some incorrect syntax in it. Copy the contents of the file into a site like [this](http://jsonlint.com) and see where it notices any errors. 
 
 #### 2. Api key errors.
 
