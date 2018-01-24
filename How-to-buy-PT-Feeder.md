@@ -14,3 +14,4 @@ The following are the resellers for PT Feeder. Please contact them if you are in
 - 🇩🇪 [Bit_Ben](https://telegram.me/bit_ben) (German) → [Telegram](https://telegram.me/bit_ben)
 - 🇫🇷 [ZenPierre](https://discord.gg/cQ5CX8e) (French) → [Discord](https://discord.gg/cQ5CX8e)
 - 🇨🇳 [Billy Wu](https://t.me/ProfitTrailerFeeder) (Chinese) → [Telegram](https://t.me/ProfitTrailerFeeder)
+- SA [iAmVae Victus](https://telegram.me/iAmVaeVictus) (South Africa) → [Telegram](https://telegram.me/iAmVaeVictus)
