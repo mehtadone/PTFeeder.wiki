@@ -6,8 +6,8 @@ This is one of two basic configuration files for PTF. It contains some basic inf
 The config file is split into sections All these sections are surrounded by curly brackets like this
 
     "Host": {
-      "TrexPairsLocation": "...",
-      "PoloPairsLocation": "...",
+      "TrexPairsLocation": "",
+      "PoloPairsLocation": "",
       "HostName": "BTC",
       ...
     },
