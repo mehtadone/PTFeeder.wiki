@@ -22,37 +22,37 @@ The path to the location of your Bittrex `trading` folder. The folder where `pai
 
 Optional: You can set the path to your application.properties file separately from the Pairs location. Just in case you need it. If you don't know if you need it then you most likely won't.
 
-    "TrexApplicationPropertiesLocation": "/wherever/you/want/your/application.properties"
+    "TrexApplicationPropertiesLocation": "/wherever/you/want/your/application.properties",
 
 #### PoloPairsLocation
 
-    "PoloPairsLocation": "/opt/bot/polo/trading"
+    "PoloPairsLocation": "/opt/bot/polo/trading",
 
 The same as TrexPairsLocation but for your Poloniex bots. (Optional, should be empty if you're not running a bot on Poloniex). or example `C:\\Users\\HeMan\\Desktop\\polo\\PT\\trading`
 
 Optional: You can set the path to your application.properties file separately from the Pairs location. Just in case you need it. If you don't know if you need it then you most likely won't.
 
-    "PoloApplicationPropertiesLocation": "/wherever/you/want/your/application.properties"
+    "PoloApplicationPropertiesLocation": "/wherever/you/want/your/application.properties",
 
 #### BinancePairsLocation
 
-    "BinancePairsLocation": "/opt/bot/binance/trading"
+    "BinancePairsLocation": "/opt/bot/binance/trading",
 
 The same as PoloPairsLocation but for your Binance bots. (Optional, should be empty if you're not running a bot on Binance). or example `C:\\Users\\HeMan\\Desktop\\binance\\PT\\trading`
 
 Optional: You can set the path to your application.properties file separately from the Pairs location. Just in case you need it. If you don't know if you need it then you most likely won't.
 
-    "BinanceApplicationPropertiesLocation": "/wherever/you/want/your/application.properties"
+    "BinanceApplicationPropertiesLocation": "/wherever/you/want/your/application.properties",
 
 #### HostName
 
-    "HostName": "My PT-Feeder Bot1"
+    "HostName": "My PT-Feeder Bot1",
 
 The Name of your instance. When running multiple instances this helps to separate them in Telegram Messages.
 
 #### LicenseKey
 
-    "LicenseKey": "XXXX-XXXX-XXXX-XXXX"
+    "LicenseKey": "XXXX-XXXX-XXXX-XXXX",
 
 This is the license key for PT Feeder provided to you by your reseller. Note that you also need to register your API key that you use on your bot with the PT Feeder License bot on Telegram. See our [License Activation page](https://github.com/mehtadone/PTFeeder/wiki/License-Registration-and-Activation) about details here.
 
@@ -64,13 +64,13 @@ This is for later use and currently not used. Please leave the defaults in there
 
 #### MarketConditionCheckInMinutes
 
-    "MarketConditionCheckInMinutes": "5"
+    "MarketConditionCheckInMinutes": "5",
 
 This is how often PT Feeder should check for changes in the market condition. If you are using Profit Trailer on Binance, you should set this 5 or more to avoid IP bans. 
 
 #### CalculateTrailingValues
 
-    "CalculateTrailingValues": "true"
+    "CalculateTrailingValues": "true",
 
 PT Feeder by default [calculates the optimal trailing buy and profit](https://github.com/mehtadone/PTFeeder/wiki/Trailing-Volatility) based on historic candles. Several settings use this calculation as a base for the configured [offsets](https://github.com/mehtadone/PTFeeder/wiki/Trailing-Calculation). 
 
@@ -80,13 +80,13 @@ If set to `true` the candles are used and the `MaxTrailingBuy` value will define
 
 #### UseMaxCostPercentage
 
-    "UseMaxCostPercentage": "true"
+    "UseMaxCostPercentage": "true",
 
 If this is set to `true`, then the `Cost` value in appsettings.json will use a percentage of your TCV. If this is set to false, then the `Cost` is an absolute value. 
 
 #### UseMinBuyBalancePercentage
 
-    "UseMinBuyBalancePercentage": "true"
+    "UseMinBuyBalancePercentage": "true",
 
 If this is set to `true`, then the `MinBuyBalance` value in appsettings.json will use a percentage of your TPV. If this is set to `false`, then the `MinBuyBalance` is an absolute value.
 
