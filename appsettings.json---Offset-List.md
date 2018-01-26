@@ -8,6 +8,12 @@ Each of the following offsets are optional. They can be added to any grouping or
 
 Offsets the default BuyValue and gets translated to XXX-XXX_buy_value
 
+### BuyValueLimitOffset
+
+`"BuyValueLimitOffset": "50"`
+
+Offsets the default BuyValueLimit and gets translated to XXX-XXX_buy_value_limit. Only used for spread and cross strategies. 
+
 ### CostOffset
 
 `"CostOffset": "4"`
