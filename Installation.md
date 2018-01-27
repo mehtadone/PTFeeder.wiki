@@ -2,9 +2,7 @@
 
 PT Feeder runs on all major Operating Systems including but not only Windows, macOS and Linux. Follow these easy steps to get up and running PT Feeder. Be aware that you still need to configure it to your needs before you run it.
 
-**NOTE THAT YOU NEED AT LEAST 2GB OF RAM TO RUN BOTH PT AND PTF ON THE SAME MACHINE**
-
-It is highly reccommended that you run Profit Trailer and PT Feeder on a VPS. We personally are a fan of [Vultr](https://www.vultr.com/?ref=7310967) (this is a referral link)
+It is highly reccommended that you run Profit Trailer and PT Feeder on a VPS. We personally are a fan of [Vultr](https://www.vultr.com/?ref=7310967) (get at least 2GB of RAM there to run Feeder and PT at the same time)
 
 For those of you who want to setup on your own, following are the steps.
 
