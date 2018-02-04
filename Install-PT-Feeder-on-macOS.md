@@ -1,0 +1,50 @@
+__Important note:__ PT Feeder is a companion app to Profit Trailer. It doesn't have its own interface. It generates Config files for Profit Trailer. For details on that please see [How PT Feeder works](https://github.com/mehtadone/PTFeeder/wiki/How-PT-Feeder-works).
+
+After you have installed PT Feeder you need to start/stop it in addtion to Profit Trailer.
+
+## Technical Requirements
+
+- macOS (10.7 or higher should be fine)
+- At least 4GB RAM
+- .NET SDK
+- A solid Text Editor. Best practice is to use [Atom](https://atom.io) or [Visual Studio Code](https://code.visualstudio.com/)
+
+## Start the installation
+
+#### Install .NET SDK
+
+First of all install Dotnet Core by Microsoft. [You can get it the SDK from here](https://www.microsoft.com/net/learn/get-started/macos). Don't do anything else then Downloading and Installing the SDK from that page. Don't do the "Creat your App" part on that page. You only need to install the SDK.
+
+#### Download and Unpack PT-Feeder
+
+Now head to [the Release Page of PT-Feeder](https://github.com/mehtadone/PTFeeder/releases) and download your copy. It's that link they say something likes ```pt-feeder-v1.x.y.123.zip``` Unpack this ZIP-File into a location of your choice. It is best practice to look for a folder anywhere in the user directory. Don't just leave it in your downloads or the desktop or you might easily mess up. Also rename the folder to something general like pt-feeder so it can stay there for every new version too.
+
+## Configure & Start PT Feeder
+
+#### Configure PT Feeder to your needs
+
+__IMPORTANT__ This is key. You need to make yourself comfortable with how PT Feeder works. There are quite some documents on this wiki that help you on that. You need to at least do the basic setup in the hostsettings.json file and the appsettings.json. Both can be found in the config folder. Each of both has its own page on here. Check the navigation to the right to find your way.
+
+Once you have your basic config done come back here and continue.
+
+#### Run PT Feeder
+
+To run PT Feeder open a TERMINAL window. If you don't know how to do that or find any other problem with navigating around your system, there's good help on that [on other sites like this](https://www.macworld.co.uk/feature/mac-software/how-use-terminal-on-mac-3608274/).
+
+Now navigate to the folder where you unzipped PTF to. In there run:
+
+    dotnet pt-feeder.dll
+
+You should immediately get some output from that. Look closely at it and see what it reads. Maybe you will get some errors. These can relate to licensing issues or any other mistake you made on the config file. Try to parse this error and see the navigation on the right for Common known Errors before you ask support for help.
+
+If everything runs well hit ```CTRL + C``` to shut down PT-Feeder again. 
+
+**Only continue if everything went well so far. If you get any errors you need to solve them first.**
+
+#### Install PM2 process manager for ease of use.
+
+...
+
+## Any Problems? 
+
+[Check the Common Errors Page](https://github.com/mehtadone/PTFeeder/wiki/Common-errors)
