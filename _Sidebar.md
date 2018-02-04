@@ -10,7 +10,7 @@
 * [Installation](https://github.com/mehtadone/PTFeeder/wiki/Installation)
   - [Windows](https://github.com/mehtadone/PTFeeder/wiki/Install-PT-Feeder-on-Windows)
   - Linux 
-  - macOS
+  - [macOS](https://github.com/mehtadone/PTFeeder/wiki/Install-PT-Feeder-on-macOS)
 * [Update PTF to new version](https://github.com/mehtadone/PTFeeder/wiki/Updating-PT-Feeder)
 
 ### Problem Solving
