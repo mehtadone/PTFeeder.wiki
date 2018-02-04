@@ -43,12 +43,16 @@ If everything runs well hit ```CTRL + C``` to shut down PT-Feeder again.
 
 #### Install PM2 process manager for ease of use.
 
-1. Download and install Node.js at from https://nodejs.org/en/
+1. Download and install Node.js at from [their Website](https://nodejs.org/en/)
 2. Start your Teminal and install PM2 by typing: sudo npm install pm2@latest -g
-3. When it is installed, in Terminal, navigate to your PT-Feeder folder (where you put it on YOUR Mac) by typing: cd and the folder adress i.e.: (cd /Profittrailer/PT-Feeder)
+3. When it is installed, in Terminal, navigate to your PT-Feeder folder (where you put it on YOUR Mac)
 4. Type pm2 start pm2-PT-Feeder.json and hit enter
 
-Now it should be running and you can follow what happens in your log file in PT-Feeder/Logs
+Now it should be running and you can follow what happens in your log file in PT-Feeder/Logs or via `pm2 logs`. See the [PM2 manual](http://pm2.keymetrics.io/docs/usage/quick-start/) on more details about how pm2 works.
+
+IMPORTANT: Once pt feeder was add to your PM2 installation you can start and stop it using its ID. You don't need to navigate to the folder again. Just type `pm2 status` from any folder in your terminal. If your terminal window is wide enough it should show a column named ID with the ID next to your pt-feeder. Else make your window wider and repeat the command. If you have the ID you can easily do `pm2 restart 0` for example if 0 is the ID.
+
+Note: You can also add PT to PM2 if you haven't already. There's a similar pm2-file in the folder of your Profit Trailer. Adding it works the same way and you can then use PM2 to comfortably manage both tools.
 
 ## Any Problems? 
 
