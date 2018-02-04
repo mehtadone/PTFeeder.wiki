@@ -43,7 +43,12 @@ If everything runs well hit ```CTRL + C``` to shut down PT-Feeder again.
 
 #### Install PM2 process manager for ease of use.
 
-...
+1. Download and install Node.js at from https://nodejs.org/en/
+2. Start your Teminal and install PM2 by typing: sudo npm install pm2@latest -g
+3. When it is installed, in Terminal, navigate to your PT-Feeder folder (where you put it on YOUR Mac) by typing: cd and the folder adress i.e.: (cd /Profittrailer/PT-Feeder)
+4. Type pm2 start pm2-PT-Feeder.json and hit enter
+
+Now it should be running and you can follow what happens in your log file in PT-Feeder/Logs
 
 ## Any Problems? 
 
