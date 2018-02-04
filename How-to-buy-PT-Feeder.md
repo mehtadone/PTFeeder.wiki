@@ -2,9 +2,9 @@ The following are the resellers for PT Feeder. Please contact them if you are in
 
 ## CryptoProfitBot (English, General Support)
 
-- 💬[Discord](https://discord.gg/MZkaU4U) 
+- **💸[Shop](https://cryptoprofitbot.com/)**
 - 📺[YouTube](https://www.youtube.com/channel/UCCG84JjbL1Y38aN1Vtoa3ag)
-- 💸[Shop](https://cryptoprofitbot.com/)
+
 
 ## International Resellers
 
