@@ -98,7 +98,7 @@ Now it should be running and you can follow what happens in your log file in PT-
 
     **You should be able to see the log file in logs folder**
 
-    Now watch the log output, it will tell you a bit about what the program is doing. As soon as you hit Ctrl-C (PC) or CMD+C (macOS) the Program will stop. If you want to keep it running in the background, you can use [Screen](https://www.gnu.org/software/screen/manual/screen.html) or [tmux](https://github.com/tmux/tmux/wiki)
+    Now watch the log output, it will tell you a bit about what the program is doing. As soon as you hit Ctrl-C the Program will stop. If you want to keep it running in the background, you can use [Screen](https://www.gnu.org/software/screen/manual/screen.html) or [tmux](https://github.com/tmux/tmux/wiki)
 
     If you're using pm2 just start `pm2 monit` to monitor all your processes started with pm2 and see their console outputs.
 
