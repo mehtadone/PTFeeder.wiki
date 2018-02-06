@@ -2,7 +2,11 @@ In the config folder, there is a sub-folder for each market condition you have d
 
 Note that if you add something in here that PT Feeder also generates, then you will end up with the property in your PT properties file twice. 
 
-#### Pairs.txt
+Common (From version 1.3.5)
+
+A folder called "common" can be added in the config directory. This can contain pairs.txt, dca.txt and indicator.txt. Contents from these files will ALWAYS get copied to their corresponding PT properties files, avoiding repeating in each of your market condition folders. 
+
+#### pairs.txt
 
 Things that can go in here are:
 
@@ -10,7 +14,7 @@ Things that can go in here are:
 * Pending order properties
 * Stop loss triggers
 
-#### DCA.txt
+#### dca.txt
 
 Things that should go in here are:
 
@@ -18,6 +22,6 @@ Things that should go in here are:
 * Pending order properties
 * Stop loss properties
 
-#### Indicator.txt
+#### indicator.txt
 
 PT Feeder does not generate any indicator properties. You will need add your indicators in here. Note that you can switch indicators per market condition
