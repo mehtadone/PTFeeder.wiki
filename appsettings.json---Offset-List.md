@@ -1,4 +1,4 @@
-Each of the following offsets are optional. They can be added to any grouping or market condition and are applied as per this page. 
+Each of the following offsets are optional. They can be added to any grouping or market condition and are applied as per this page. For full details on what the Profit Trailer property does, [see here](https://wiki.profittrailer.io/doku.php/pairs.properties)
 
 ## Pair Specific Offsets. 
 
@@ -73,4 +73,16 @@ Offsets the default MaxTrailingBuy and gets translated to XXX-XXX_trailing_buy.
 `"TrailingProfitOffset": "50"`
 
 Offsets the default MaxTrailingProfit and gets translated to XXX-XXX_trailing_profit.
+
+### MinBuyVolumeOffset
+
+`"MinBuyVolumeOffset": "50"`
+
+Offsets the default MinBuyVolume and gets translated to XXX-XXX_min_buy_volume.
+
+### MinBuyPriceOffset
+
+`"MinBuyPriceOffset": "50"`
+
+Offsets the default MinBuyPrice and gets translated to XXX-XXX_min_buy_price.
 
