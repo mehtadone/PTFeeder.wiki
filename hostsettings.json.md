@@ -90,6 +90,12 @@ If this is set to `true`, then the `Cost` value in appsettings.json will use a p
 
 If this is set to `true`, then the `MinBuyBalance` value in appsettings.json will use a percentage of your TPV. If this is set to `false`, then the `MinBuyBalance` is an absolute value.
 
+#### BackupTradingFiles (from 1.3.5)
+
+    "BackupTradingFiles": "true",
+
+Automatically create backups of your existing .properties files in your Profit Trailer trading directory on startup of PT Feeder. This can be switched off by settings this to false. 
+
 #### TelegramBotId and TelegramChatId`
 
     "TelegramBotId": "4178xxx:AAxxxxxxxxxxxxxxTY",
