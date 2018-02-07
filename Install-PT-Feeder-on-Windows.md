@@ -31,7 +31,11 @@ Once you have your basic config done come back here and continue.
 
 #### Run PT Feeder
 
-To run PT Feeder open a CMD window. If you don't know how to do that or find any other problem with navigating around your system, there's good help on that [on other sites like this](https://www.computerhope.com/issues/chusedos.htm).
+To run PT Feeder open a CMD window. 
+
+**If you don't know how to do that or if you have any other problem navigating around your system,** there's good help on that [on other sites like this](https://www.computerhope.com/issues/chusedos.htm).
+
+Also there are a bunch of videos out there on how to use the Windows Command Prompt [like these](https://www.youtube.com/watch?v=MBBWVgE0ewk&list=PL6gx4Cwl9DGDV6SnbINlVUd0o2xT4JbMu)
 
 Now navigate to the folder where you unzipped PTF to. In there run:
 
