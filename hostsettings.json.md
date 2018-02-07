@@ -66,7 +66,7 @@ This is for later use and currently not used. Please leave the defaults in there
 
     "MarketConditionCheckInMinutes": "5",
 
-This is how often PT Feeder should check for changes in the market condition. If you are using Profit Trailer on Binance, you should set this 5 or more to avoid IP bans. 
+This is how often PT Feeder should check for changes in the market condition. 
 
 #### CalculateTrailingValues
 
@@ -95,6 +95,18 @@ If this is set to `true`, then the `MinBuyBalance` value in appsettings.json wil
     "BackupTradingFiles": "true",
 
 Automatically create backups of your existing .properties files in your Profit Trailer trading directory on startup of PT Feeder. This can be switched off by settings this to false. 
+
+#### TurnsToRegenerateFiles (from 1.3.5)
+
+    "TurnsToRegenerateFiles ": "5",
+
+PT Feeder will regenerate Profit Trailer properties files every market condition change or this many times. The default is 5.
+
+#### VolatilityDivider (from 1.3.5)
+
+    "VolatilityDivider ": "2",
+
+When using CalculateTrailingValues, the default divisor of the upside or downside volatility is 2. This can be changed here. 
 
 #### TelegramBotId and TelegramChatId`
 
