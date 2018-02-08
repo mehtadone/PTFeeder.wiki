@@ -10,7 +10,7 @@ Check that the correct api key is registered with the PT Feeder api bot. It need
 
 #### 3. Sequence contains no element / Could not get BTC price change from all exchanges. Returning a massive value so you end up in superbear error
 
-Check that the timezone and time on your machine/vps is correct. PT uses your computer time to get prices from the exchange. If this is wrong, then the wrong prices will be queried from the exchange. This is a good tool for windows to check: [TimeZoneSync](timesynctool.com) 
+Check that the timezone and time on your machine/vps is correct. PT uses your computer time to get prices from the exchange. If this is wrong, then the wrong prices will be queried from the exchange. This is a good tool for windows to check: [TimeZoneSync](http://www.timesynctool.com) 
 
 #### 4. PT Feeder is overwriting my pairs.properites.
 
