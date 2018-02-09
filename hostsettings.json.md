@@ -100,7 +100,7 @@ Automatically create backups of your existing .properties files in your Profit T
 
     "TurnsToRegenerateFiles ": "5",
 
-PT Feeder will regenerate Profit Trailer properties files every market condition change or this many times. The default is 5.
+PT Feeder will regenerate Profit Trailer properties files every market condition change or this many times regardless. The default is 5.
 
 #### VolatilityDivider (from 1.3.5)
 
