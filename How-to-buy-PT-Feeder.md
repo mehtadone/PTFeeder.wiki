@@ -12,6 +12,5 @@ The following are the resellers for PT Feeder. Please contact them if you are in
 - 🇷🇺 [Nawwo](https://telegram.me/t1m3c) (Russian) → [Telegram](https://telegram.me/t1m3c)
 - 🇮🇹 [Valez79](https://telegram.me/Valez79) (Italian) → [Telegram](https://telegram.me/Valez79)
 - 🇨🇳 [Billy Wu](https://t.me/ProfitTrailerFeeder) (Chinese) → [Telegram](https://t.me/ProfitTrailerFeeder)
-- 🇿🇦 [iAmVae Victus](https://telegram.me/iAmVaeVictus) (South Africa) → [Telegram]
-(https://telegram.me/iAmVaeVictus)
+- 🇿🇦 [iAmVae Victus](https://telegram.me/iAmVaeVictus) (South Africa) → [Telegram](https://telegram.me/iAmVaeVictus)
 - 🇫🇷 [ZenPierre](https://discord.gg/cQ5CX8e) (French) → [Discord](https://discord.gg/cQ5CX8e)
