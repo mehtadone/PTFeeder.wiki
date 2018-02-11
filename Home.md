@@ -12,9 +12,11 @@ Otherwise look through our navigation to the right and help yourself.
 
 ### General information
 
-PT Feeder is an authorised-add on to [Profit Trailer](https://profittrailer.io/pt/mehtadone/), one of the best crypto trading bots. 
+PT Feeder is an authorised-add on to [Profit Trailer](https://profittrailer.io/pt/mehtadone/), one of the best crypto trading bots. However it is developed and supported by a different team and the Profit Trailer support channels will not be able to provide any support information about this tool.
 
-However it is developed and supported by a different team and the Profit Trailer support channels will not be able to provide any support information about this tool. For support, please [read the wiki](https://github.com/mehtadone/PTFeeder/wiki) and go to the [CryptoProfitBot Central Help Page](https://help.cryptoprofitbot.com/start/)
+### Community & Support
+
+For support, please [read the wiki](https://github.com/mehtadone/PTFeeder/wiki) and go to the [CryptoProfitBot Central Help Page](https://help.cryptoprofitbot.com/start/). You will also find a link to the __Discord Community__ on that Help Page.
 
 ### Warning
 
