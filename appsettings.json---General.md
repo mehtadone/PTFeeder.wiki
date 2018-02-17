@@ -85,7 +85,7 @@ These are pairs where no config is generated. The default list is made from coin
 
     "EnabledPairsOnly": "ETH,LTC"
 
-Basically the opposite of ExcludedPairs. Pairs here will be the only ones generated configuration for. If you use Excluded Pairs at the same time, pairs on the list of excluded pairs will not be enabled (Excluded has precedence). If you want to have pairs on SomOnlyPairs and you use the EnabledPairsOnly feature you need to enable them on this list first before you can use them on SomOnlyPairs
+Basically the opposite of ExcludedPairs. Coins here will be the only ones generated configuration for. If a coin is on the Excluded list and Enabled list, then the coin will be excluded. (Excluded has precedence). If you want to have coins on SomOnlyPairs and you use the EnabledPairsOnly feature you need to enable them on this list first before you can use them on SomOnlyPairs
 
 #### SomOnlyPairs
 
