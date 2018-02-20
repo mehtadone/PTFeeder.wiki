@@ -3,6 +3,7 @@ This is one of two basic configuration files for PTF. It contains some basic inf
 
 ### Section: Host
 
+
 The config file is split into sections All these sections are surrounded by curly brackets like this
 
     "Host": {
@@ -14,35 +15,21 @@ The config file is split into sections All these sections are surrounded by curl
 
 The Host section is the first one containing these variables:
 
-#### TrexPairsLocation
+#### Folder Locations
 
-    "TrexPairsLocation": "/opt/bot/trex/trading"
+    "ProfitTrailerFolder1": "/opt/bot/trex",
 
-The path to the location of your Bittrex `trading` folder. The folder where `pairs.properties` is located. (Optional, should be empty if you're not running a bot on Bittrex). Note that windows path will need \\, for example `C:\\Users\\HeMan\\Desktop\\trex\\PT\\trading`
+This needs to point to the root directory of Profit Trailer. 
 
-Optional: You can set the path to your application.properties file separately from the Pairs location. Just in case you need it. If you don't know if you need it then you most likely won't.
+Note that windows path will need double \, for example `C:\\Users\\HeMan\\Desktop\\trex\\PT`
 
-    "TrexApplicationPropertiesLocation": "/wherever/you/want/your/application.properties",
+As PT Feeder can support up to 4 Profit Trailer bots (they need to be on different exchanges), you can add the following to your hostsettings.json file: 
 
-#### PoloPairsLocation
+    "ProfitTrailerFolder2": "",
+    "ProfitTrailerFolder3": "",
+    "ProfitTrailerFolder4": "",
 
-    "PoloPairsLocation": "/opt/bot/polo/trading",
-
-The same as TrexPairsLocation but for your Poloniex bots. (Optional, should be empty if you're not running a bot on Poloniex). or example `C:\\Users\\HeMan\\Desktop\\polo\\PT\\trading`
-
-Optional: You can set the path to your application.properties file separately from the Pairs location. Just in case you need it. If you don't know if you need it then you most likely won't.
-
-    "PoloApplicationPropertiesLocation": "/wherever/you/want/your/application.properties",
-
-#### BinancePairsLocation
-
-    "BinancePairsLocation": "/opt/bot/binance/trading",
-
-The same as PoloPairsLocation but for your Binance bots. (Optional, should be empty if you're not running a bot on Binance). or example `C:\\Users\\HeMan\\Desktop\\binance\\PT\\trading`
-
-Optional: You can set the path to your application.properties file separately from the Pairs location. Just in case you need it. If you don't know if you need it then you most likely won't.
-
-    "BinanceApplicationPropertiesLocation": "/wherever/you/want/your/application.properties",
+On versions prior to 1.4.0, see [here](https://github.com/mehtadone/PTFeeder/wiki/Pre-1.4-Folder-Locations-in-hostsettings.json)
 
 #### HostName
 
