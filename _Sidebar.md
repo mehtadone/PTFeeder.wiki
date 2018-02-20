@@ -27,5 +27,5 @@
   - [Offset groups](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-Groups)
   - [DCA offsets](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---DCA-Offset-List)
   - [Pair offsets](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Offset-List)
-  - [Buy Strategy Override](https://github.com/mehtadone/PTFeeder/wiki/appsettings.json---Buy-Strategy-Overrides) 
+  - [Buy Strategy Override](https://github.com/mehtadone/PTFeeder/wiki/Buy-Strategy-Overrides) 
 * [Market Folders](https://github.com/mehtadone/PTFeeder/wiki/Market-Folders) 
