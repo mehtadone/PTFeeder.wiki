@@ -80,9 +80,15 @@ Offsets the default MaxTrailingProfit and gets translated to XXX-XXX_trailing_pr
 
 Offsets the default MinBuyVolume and gets translated to XXX-XXX_min_buy_volume.
 
-### MinBuyPriceOffset
+### BuyAvailableVolumeTriggerOffset (from v1.4.0)
 
-`"MinBuyPriceOffset": "50"`
+`"BuyAvailableVolumeTriggerOffset": "50"`
 
-Offsets the default MinBuyPrice and gets translated to XXX-XXX_min_buy_price.
+Offsets the default BuyAvailableVolumeTrigger and gets translated to XXX-XXX_min_buy_price.
+
+### RebuyTimeoutOffset (from v1.4.0)
+
+`"RebuyTimeoutOffset": "50"`
+
+Offsets the default RebuyTimeout and gets translated to XXX-XXX_buy_available_volume_trigger.
 
