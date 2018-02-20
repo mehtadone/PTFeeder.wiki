@@ -137,11 +137,23 @@ This is the base value for your trailing profit.
 
 This is the sell strategy. This gets translated to ALL_sell_strategy. 
 
+#### MinBuyPrice
+
+    "MinBuyPrice": "0.0055"
+
+This gets translated to ALL_min_buy_price 
+
+#### MinBuyVolume (from v.1.3.6)
+
+    "MinBuyVolume": "500"
+
+This gets translated to ALL_min_buy_volume 
+
 #### MaxBuySpread
 
     "MaxBuySpread": "1"
 
-This gets translated to ALL_max_buy_spread.
+This gets translated to ALL_max_buy_spread. This is an optional property
 
 #### MinProfit
 
@@ -149,6 +161,17 @@ This gets translated to ALL_max_buy_spread.
 
 This gets translated to ALL_min_profit. Only applicable if your sell strategy is HIGHBB. This is an optional property
 
+#### BuyAvailableVolumeTrigger (from v1.4.0)
+
+    "BuyAvailableVolumeTrigger": "150"
+
+This gets translated to buy_available_volume_trigger in dca.properites. This is an optional property
+
+#### RebuyTimeout (from v1.4.0)
+
+    "RebuyTimeout": "5"
+
+This gets translated to ALL_rebuy_timeout in dca.properites. This is an optional property
 
 #### DcaTrailingBuy
 
@@ -199,17 +222,31 @@ This is translated to sell_value in dca.properites. Note this is not pair specif
 
 This is translated to sell_trigger in dca.properites. Note this is not pair specific. This is an optional property
 
-#### MinBuyVolume
+#### DcaMaxBuySpread
 
-    "MinBuyVolume": "150"
+    "DcaMaxBuySpread": "1.5"
 
-This gets translated to ALL_min_buy_volume 
+This is translated to max_buy_spread in dca.properites. Note this is not pair specific. This is an optional property
 
-#### MinBuyPrice
+#### DcaMaxBuySpread
 
-    "MinBuyPrice": "0.0055"
+    "DcaMaxBuySpread": "1.5"
 
-This gets translated to ALL_min_buy_price 
+This is translated to max_buy_spread in dca.properites. Note this is not pair specific. This is an optional property
+
+#### DcaBuyAvailableVolumeTrigger (from v1.4.0)
+
+    "DcaBuyAvailableVolumeTrigger": "150"
+
+This gets translated to buy_available_volume_trigger in dca.properites. Note this is not pair specific. This is an optional property
+
+#### DcaRebuyTimeout (from v1.4.0)
+
+    "DcaRebuyTimeout": "5"
+
+This gets translated to rebuy_timeout in dca.properites. Note this is not pair specific. This is an optional property
+
+
 
 #### TopCurrenciesToCheck
 
