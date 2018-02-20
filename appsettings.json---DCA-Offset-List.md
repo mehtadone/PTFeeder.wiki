@@ -58,13 +58,13 @@ Offsets the default DcaTrailingProfit and gets translated to trailing_profit.
 
 Offsets the default DcaSellTrigger and gets translated to sell_trigger. Only used for HIGHBB sell strategy.
 
-### DcaRebuyTimeoutOffset
+### DcaRebuyTimeoutOffset (from v1.4)
 
 `"DcaRebuyTimeoutOffset": "50"`
 
 Offsets the default DcaRebuyTimeout and gets translated to rebuy_timeout.
 
-### DcaBuyAvailableVolumeTriggerOffset
+### DcaBuyAvailableVolumeTriggerOffset (from v1.4)
 
 `"DcaBuyAvailableVolumeTriggerOffset": "50"`
 
