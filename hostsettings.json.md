@@ -23,7 +23,7 @@ This needs to point to the root directory of Profit Trailer.
 
 Note that windows path will need double \, for example `C:\\Users\\HeMan\\Desktop\\trex\\PT`
 
-As PT Feeder can support up to 4 Profit Trailer bots (they need to be on different exchanges), you can add the following to your hostsettings.json file: 
+As PT Feeder can support up to 4 Profit Trailer bots, you can add the following to your hostsettings.json file: 
 
     "ProfitTrailerFolder2": "",
     "ProfitTrailerFolder3": "",
