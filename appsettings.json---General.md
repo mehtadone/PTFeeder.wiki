@@ -165,7 +165,7 @@ This gets translated to ALL_min_profit. Only applicable if your sell strategy is
 
     "BuyAvailableVolumeTrigger": "150"
 
-This gets translated to buy_available_volume_trigger in dca.properites. This is an optional property
+This gets translated to ALL_buy_available_volume_trigger in pairs.properites. This is an optional property
 
 #### RebuyTimeout (from v1.4.0)
 
