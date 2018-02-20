@@ -4,7 +4,11 @@ Note that if you add something in here that PT Feeder also generates, then you w
 
 ### Common folder (From version 1.3.5)
 
-A folder called "common" can be added in the config directory. This can contain pairs.txt, dca.txt and indicator.txt. Contents from these files will ALWAYS get copied to their corresponding PT properties files, avoiding repeating in each of your market condition folders. 
+A folder called "common" can be added in the config directory. This can contain pairs.txt, dca.txt and indicator.txt. Contents from these files will ALWAYS get copied to their corresponding PT properties files at the beginning, avoiding repeating in each of your market condition folders. 
+
+### Footer folder (From version 1.4.0)
+
+A folder called "footer" can be added in the config directory. This can contain pairs.txt, dca.txt and indicator.txt. Contents from these files will ALWAYS get copied to their corresponding PT properties files at the end, avoiding repeating in each of your market condition folders.
 
 ### Market condition named folders. 
 
