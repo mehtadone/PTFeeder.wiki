@@ -5,7 +5,9 @@ The appsettings.json file is the second file of PTF configuration. It contains a
 
 The General section of this file sets some basic values that partly get overridden and or mofidied in market or coin related sections later in the file. It is worth noting that PT Feeder generates coin specific overrides which in turn makes majority of the ALL_ properties obsolete. Only the ALL properties that not been overriden will have an impact on PT and they can be added in pairs.txt. 
 
-Before reading these, you should be familiar with the Profit Trailer properties that they get translated to. These can be found [here](https://wiki.profittrailer.io/doku.php)
+Before reading these, you should be familiar with the Profit Trailer properties that they get translated to. 
+
+**These can be found [here](https://wiki.profittrailer.io/doku.php)**
 
 #### BaseCurrency
 
@@ -13,11 +15,11 @@ Before reading these, you should be familiar with the Profit Trailer properties 
 
 The Currency/Market your Bot is trading on. Should match the MARKET = BTC value in your PAIRS.properties file for ProfitTrailer. It is translated to the MARKET property. 
 
-#### Cost
+#### MaxCost (was Cost pre v1.4)
 
-    "Cost": "0.003"
+    "MaxCost": "0.003"
 
-The Base value for cost per trade. It will be modified later by market conditions but this is the Base value for these modifications. It is translated to the ALL_max_cost property in pairs.properties. If UseMaxCostPercentage in hostsettings.json is set to true, then this should be a a percentage value. 
+The Base value for cost per trade. It will be modified later by market conditions but this is the Base value for these modifications. It is translated to the ALL_max_cost property in pairs.properties. If UseMaxCostPercentage in hostsettings.json is set to true, then this should be a percentage value. 
 
 #### BuyStrategy
 
@@ -49,7 +51,7 @@ This will result in the calculated buy_value of -9 (because -10% of -10 is 1 and
 
     "BuyValueLimit": "0"
 
-This is the default value to base the BuyValueLimitOffset off and is used for the ALL_buy_value_limit property. This is only used for Cross and Spread strategies and available from version 1.3.4 onwards.
+This is the default value to base the BuyValueLimitOffset off and is used for the ALL_buy_value_limit property. This is only used for Cross and Spread strategies. This is an optional property
 
 #### SellValue
 
@@ -69,53 +71,65 @@ This is the default value for DCA enabled. False always takes precedence, so if 
 
 This is the property that gets translated to ALL_min_buy_balance. If UseMinBuyBalancePercentage is set to true, this should be a percentage value. 
 
-#### NumberOfPairs
+#### MaxTradingPairs (was NumberOfPairs pre v1.4)
 
-    "NumberOfPairs": "15"
+    "MaxTradingPairs": "15"
 
 This is the property that gets translated to ALL_max_trading_pairs. 
 
-#### ExcludedPairs
+#### ExcludedCoins (was ExcludedPairs pre v1.4)
 
-    "ExcludedPairs": "SAFEX,BNB,BTS,BTA,DAR,DRACO,SLING,CRYPT,DOGE,UNO,SC,INCNT,NAUT,SJCX,NOTE,TKN,TIME"
+    "ExcludedCoins": "SAFEX,BNB,BTS,BTA,DAR,DRACO,SLING,CRYPT,DOGE,UNO,SC,INCNT,NAUT,SJCX,NOTE,TKN,TIME"
 
 These are pairs where no config is generated. The default list is made from coins that are or will be delisted from Bittrex. 
 
-#### EnabledPairsOnly
+#### EnabledCoinsOnly (was EnabledPairsOnly pre v1.4)
 
-    "EnabledPairsOnly": "ETH,LTC"
+    "EnabledCoinsOnly": "ETH,LTC"
 
-Basically the opposite of ExcludedPairs. Coins here will be the only ones configuration is generated for. If a coin is on the Excluded list and Enabled list, then the coin will be not have any config generated for it. (Excluded has precedence). If you want to have coins on SomOnlyPairs and you use the EnabledPairsOnly feature you need to enable them on this list first before you can use them on SomOnlyPairs
+Basically the opposite of ExcludedCoins. Coins here will be the only ones configuration is generated for. If a coin is on the Excluded list and Enabled list, then the coin will be not have any config generated for it. (Excluded has precedence). If you want to have coins on SomOnlyCoins and you use the EnabledCoinsOnly feature you need to enable them on this list first before you can use them on SomOnlyCoins
 
-#### SomOnlyPairs
+#### SomOnlyCoins (was SomOnlyPairs pre v1.4)
 
-    "SomOnlyPairs": "SAFEX,BNB,BTS,BTA,DAR,DRACO,SLING,CRYPT,DOGE,UNO,SC,INCNT,NAUT,SJCX,NOTE,TKN,TIME"
+    "SomOnlyCoins": "SAFEX,BNB,BTS,BTA,DAR,DRACO,SLING,CRYPT,DOGE,UNO,SC,INCNT,NAUT,SJCX,NOTE,TKN,TIME"
 
 These are pairs where coins are forced into sell only mode. 
 
-#### DcaExcluded
+#### DcaExcludedCoins (was DcaExcluded pre v1.4)
 
-    "DcaExcluded": "XRP"
+    "DcaExcludedCoins": "XRP"
 
 These are pairs where DCA is always false no matter what the override
 
-#### MaxTrailingProfit
+#### MaxTrailingProfit (this is only used when UseCalculatedTrailings is true in hostsettings from v1.4)
 
     "MaxTrailingProfit": "0.25"
 
-This is the maximum value the trailing profit can be. All TrailingProfitOffset are based off this value. It is translated to the ALL_trailing_profit property. 
+This is the maximum value the calculated trailing profit can be. All TrailingProfitOffset are based off this value. It is translated to the ALL_trailing_profit property. See [here](https://github.com/mehtadone/PTFeeder/wiki/Trailing-Volatility) for more info about calculated trailing values
 
-#### MinTrailingBuy
+#### MinTrailingBuy ((this is only used when UseCalculatedTrailings is true in hostsettings from v1.4))
 
     "MinTrailingBuy": "0.05"
 
-This is the minimum value the trailing buy can be. 
+This is the minimum value the calculated trailing buy can be. See [here](https://github.com/mehtadone/PTFeeder/wiki/Trailing-Volatility) for more info about calculated trailing values
 
 #### MinTrailingProfit
 
     "MinTrailingProfit": "0.05"
 
 This is the minimum value the trailing profit can be. 
+
+#### TrailingProfit (from v1.4 and used only when UseCalculatedTrailings is false in hostsettings.json)
+
+    "TrailingProfit": "0.5"
+
+This is the base value for your trailing profit. 
+
+#### TrailingBuy (from v1.4 and used only when UseCalculatedTrailings is false in hostsettings.json)
+
+    "TrailingBuy": "0.5"
+
+This is the base value for your trailing profit. 
 
 #### SellStrategy
 
@@ -133,7 +147,7 @@ This gets translated to ALL_max_buy_spread.
 
     "MinProfit": "1"
 
-This gets translated to ALL_min_profit. Only applicable if your sell strategy is HIGHBB.
+This gets translated to ALL_min_profit. Only applicable if your sell strategy is HIGHBB. This is an optional property
 
 
 #### DcaTrailingBuy
@@ -183,7 +197,7 @@ This is translated to sell_value in dca.properites. Note this is not pair specif
 
     "DcaSellTrigger": "0.6"
 
-This is translated to sell_trigger in dca.properites. Note this is not pair specific. 
+This is translated to sell_trigger in dca.properites. Note this is not pair specific. This is an optional property
 
 #### MinBuyVolume
 
