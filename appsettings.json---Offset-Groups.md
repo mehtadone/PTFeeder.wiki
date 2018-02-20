@@ -32,7 +32,7 @@ If price change for a coin is less than this maximum over the period defined in 
 
 `"ExchangeName": "Bittrex"`
 
-Offsets can be applied if the exchange name matches the ExchangeName property. Can be used to alter things like the MinBuyVolume per exchange if PT Feeder is being used to drive multiple bots on different exchanges. 
+Offsets can be applied if the exchange name matches the ExchangeName property. Can be used to alter things like the MinBuyVolume per exchange if PT Feeder is being used to drive multiple bots on different exchanges. The options are Bittrex, Poloniex and Binance
 
 ### HighLowPricePercentage (version 1.4 +)
 
