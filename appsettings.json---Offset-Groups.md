@@ -20,13 +20,35 @@ If the volume is lower than this maximum, then these offsets will apply. In the 
 
 `"MaxPriceTrendPercentageChange": "-5"`
 
-If price change for a coin is less than this maximum over the period defined in MinutesToMeasureTrend, then the offsets defined will apply. 
+If price change for a coin is less than this maximum over the period defined in MinutesToMeasureTrend, then the offsets defined will apply. This is the price at the end of the time window subtracted from the price and the start of the time window. 
 
-### LongerTermPriceChange
+### LongerTermPriceChange 
 
 `"MaxPriceTrendPercentageChange": "-5"`
 
-If price change for a coin is less than this maximum over the period defined in MinutesForLongerTermTrend, then the offsets defined will apply. 
+If price change for a coin is less than this maximum over the period defined in MinutesForLongerTermTrend, then the offsets defined will apply. This is the price at the end of the time window subtracted from the price and the start of the time window. 
+
+### Exchange (version 1.4 +)
+
+`"ExchangeName": "Bittrex"`
+
+Offsets can be applied if the exchange name matches the ExchangeName property. Can be used to alter things like the MinBuyVolume per exchange if PT Feeder is being used to drive multiple bots on different exchanges. 
+
+### HighLowPricePercentage (version 1.4 +)
+
+`"HighLowPricePercentage": "-5"`
+
+This is a property to try and check the variance of the price from the norm and is over the MinutesToMeasureTrend time window. The math is: 
+
+		firstVariance = (high.ActualPrice - low.ActualPrice) / 2
+		medianVariance = high.ActualPrice - firstVariance
+		highLowPercentage = (latestActualPrice - medianVariance) / latestActualPrice * 100
+
+### LongerTermHighLowPricePercentage  (version 1.4 +)
+
+`"MaxPriceTrendPercentageChange": "-5"`
+
+This is a property to try and check the variance of the price from the norm and is over the LongerTermMinutesToMeasureTrend time window. The math is the same as the HighLowPricePercentage
 
 ### DownsideVolatility
 
@@ -39,6 +61,12 @@ The downside volatility is measured as the average change as a percentage betwee
 `"MaxChangeFromOpen": "0.1"`
 
 The upside volatility is measured as the average change as a percentage between the open and high of the 5 minute candles over a period defined in MinutesToMeasureTrend. If this is less than 0.1%, then the offsets apply. 
+
+### UpsideDownsideVolatilityDifference  (version 1.4 +)
+
+`"MaxUpsideDownsideVolatilityDifference": "0.1"`
+
+This is the difference from the upside and downside volatility. 
 
 ### AverageCandleSize
 
