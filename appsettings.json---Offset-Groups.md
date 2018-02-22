@@ -36,7 +36,7 @@ Offsets can be applied if the exchange name matches the ExchangeName property. C
 
 ### HighLowPricePercentage (version 1.4 +)
 
-`"HighLowPricePercentage": "-5"`
+`"MaxHighLowPricePercentage": "-5"`
 
 This is a property to try and check the variance of the price from the norm and is over the MinutesToMeasureTrend time window. The math is: 
 
@@ -46,7 +46,7 @@ This is a property to try and check the variance of the price from the norm and 
 
 ### LongerTermHighLowPricePercentage  (version 1.4 +)
 
-`"MaxPriceTrendPercentageChange": "-5"`
+`"MaxHighLowPricePercentage": "-5"`
 
 This is a property to try and check the variance of the price from the norm and is over the LongerTermMinutesToMeasureTrend time window. The math is the same as the HighLowPricePercentage
 
