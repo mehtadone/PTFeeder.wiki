@@ -82,3 +82,10 @@ If you're seeing an error like this:
 This is because you forgot to escape your backslashes. On windows the path to your PT in hostsettings.json needs to have double backslashes like:
 
     "PoloPairsLocation": "C:\\pt\\vps\\pt\\polo\\trading",
+
+### 13. Not reading correct trigger
+
+If you notice that the trigger is not being read correctly, check for any spaces in your config as the json syntax is very sensitive: 
+
+`"MaxTopCoinAverageChange ": "2" will break`
+`"MaxTopCoinAverageChange": "2" will work`
