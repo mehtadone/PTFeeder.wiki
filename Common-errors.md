@@ -81,7 +81,7 @@ If you're seeing an error like this:
 
 This is because you forgot to escape your backslashes. On windows the path to your PT in hostsettings.json needs to have double backslashes like:
 
-    "PoloPairsLocation": "C:\\pt\\vps\\pt\\polo\\trading",
+    "ProfitTrailerFolder1": "C:\\pt\\vps\\pt\\polo",
 
 ### 13. Not reading correct trigger
 
