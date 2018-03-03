@@ -20,7 +20,7 @@ This is saying that if the maximum change of the top coins from your configured 
 
  `"MinBaseCoinPriceChange": "3",`
 
-This is saying that if the minimum change of your base coin (e.g ETH or BTC) is more than this min of 2% (e.g 5%), then we are in this market condition and will use the below offsets. 
+This is saying that if the minimum change of your base coin (e.g ETH or BTC) against USDT is more than this min of 2% (e.g 5%), then we are in this market condition and will use the below offsets. Note that this does not work currently when  your base coin is USDT
 
 The above two are OR. If one OR the other is true, then this is the market condition. You can also use just one of these properties, if so desired. Just delete the property you do not wish to use. 
 
