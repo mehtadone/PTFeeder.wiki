@@ -7,7 +7,7 @@ The General section of this file sets some basic values that partly get overridd
 
 Before reading these, you should be familiar with the Profit Trailer properties that they get translated to. 
 
-**These can be found [here](https://wiki.profittrailer.io/doku.php)**
+**These can be found [here](https://wiki.profittrailer.io/doku.php) on the Profit Trailer wiki**
 
 #### BaseCurrency
 
@@ -221,12 +221,6 @@ This is translated to sell_value in dca.properites. Note this is not pair specif
     "DcaSellTrigger": "0.6"
 
 This is translated to sell_trigger in dca.properites. Note this is not pair specific. This is an optional property
-
-#### DcaMaxBuySpread
-
-    "DcaMaxBuySpread": "1.5"
-
-This is translated to max_buy_spread in dca.properites. Note this is not pair specific. This is an optional property
 
 #### DcaMaxBuySpread
 
