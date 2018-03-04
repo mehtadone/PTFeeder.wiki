@@ -73,7 +73,7 @@ Unable to start Kestrel.
 
 Most likely your Timezone setting on your system is off and/or your Time is not in Sync. Please check that your system Timezone is set to the Timezone you live in. To get a reliable Time Sync on Windows, check out this [freeware tool](http://www.timesynctool.com/).
 
-### 12. Errors with the Path to your Profit Trailer
+#### 12. Errors with the Path to your Profit Trailer
 
 If you're seeing an error like this:
 
@@ -90,7 +90,7 @@ If you notice that the trigger is not being read correctly, check for any spaces
 `"MaxTopCoinAverageChange ": "2" will break`
 `"MaxTopCoinAverageChange": "2" will work`
 
-### 14. Database error
+#### 14. Database error
 
 If you see the following error, there are three things to try:
 
