@@ -83,7 +83,7 @@ This is because you forgot to escape your backslashes. On windows the path to yo
 
     "ProfitTrailerFolder1": "C:\\pt\\vps\\pt\\polo",
 
-### 13. Not reading correct trigger
+#### 13. Not reading correct trigger
 
 If you notice that the trigger is not being read correctly, check for any spaces in your config as the json syntax is very sensitive: 
 
