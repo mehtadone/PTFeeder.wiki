@@ -99,7 +99,8 @@ If you see the following error, there are three things to try:
 1. Stop PT Feeder. Delete the ptfeeder.db file in the database directory of PT Feeder. Restart feeder. 
 2. If 1 does not work, check your time and timezone. A tool to help windows users to do this is provided in Common error number 3. 
 3. If 1 and 2 do not work, make sure the database file is not in read only mode. This [Youtube](https://www.youtube.com/watch?v=dr6uA-IS_pg&t=65s) video describes how.
-4. Try downgrading from 1.4.0 to [1.3.5](https://github.com/mehtadone/PTFeeder/releases/tag/pt-feeder-v1.3.5.329). This has slightly different database handling. 
+4. Set CalculateTrailingValues as false in hostsettings.json. In appsettings.json, change MaxTrailingProfit to TrailingProfit and MaxTrailingBuy to TrailingBuy. Follow step 1 again and restart feeder. 
+5. Try downgrading from 1.4.0 to [1.3.5](https://github.com/mehtadone/PTFeeder/releases/tag/pt-feeder-v1.3.5.329). This has slightly different database handling. 
 
 #### 14. Could not find enough prices
 
