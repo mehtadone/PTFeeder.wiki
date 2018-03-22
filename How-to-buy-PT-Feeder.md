@@ -5,6 +5,14 @@ The following are the resellers for PT Feeder. Please contact them if you are in
 #### 💸[Shop](https://cryptoprofitbot.com/)
 #### 📺[YouTube](https://www.youtube.com/channel/UCCG84JjbL1Y38aN1Vtoa3ag)
 
+## Pre installed VPS
+
+LinkUpHost provides VPS solutions with Profit Trailer and PT Feeder pre installed. You still need to purchase a license from one of the resellers but this will save time in installation if you choose to go down this route. 
+
+[PT/PTF Windows VPS](https://linkuphost.com/clients/cart.php?a=add&pid=28)
+
+[PT/PTF Linux VPS](https://linkuphost.com/clients/cart.php?a=add&pid=29)
+
 ## International Resellers
 
 - 🇩🇪 [Bit_Ben](https://telegram.me/bit_ben) (German) → [Telegram](https://telegram.me/bit_ben)
