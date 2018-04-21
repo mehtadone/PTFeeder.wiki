@@ -1,3 +1,7 @@
+**THIS WIKI IS OBSOLETE AND ANYONE USING PT FEEDER 1.5 OR ABOVE, PLEASE SEE [THE NEW DOCS](https://wiki.ptfeeder.co/)**
+
+
+
 In the config folder, there is a sub-folder for each market condition you have defined. This contains three files each, pairs.txt, dca.txt and indicator.txt. When the market condition changes, the content of this file is copied over to the corresponding .properties file in the Profit Trailer trading folder. 
 
 Note that if you add something in here that PT Feeder also generates, then you will end up with the property in your PT properties file twice. 
