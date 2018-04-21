@@ -1,3 +1,5 @@
+**THIS WIKI IS OBSOLETE AND ANYONE USING PT FEEDER 1.5 OR ABOVE, PLEASE SEE [THE NEW DOCS](https://wiki.ptfeeder.co/)**
+
 PT Feeder is always in one market condition. Each market condition has its corresponding folder where any non generated properties by PT Feeder can be added to the corresponding txt file. 
 
 ### Market Conditions
