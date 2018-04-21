@@ -1,3 +1,5 @@
+**THIS WIKI IS OBSOLETE AND ANYONE USING PT FEEDER 1.5 OR ABOVE, PLEASE SEE [THE NEW DOCS](https://wiki.ptfeeder.co/)**
+
 PT Feeder (PTF) is a companion App to the Profit Trailer bot. It is able to feed three bot instances running on Bittrex, Binance and Poloniex at the same time provided they are on the same market (BTC, USDT, ETH for example), although it's not needed to run it on all three.
 
 PTF doesn't need to run in any special directory or within the directory of PT. It just needs to know where the `trading` directory of PT is to copy over the generated configuration.
