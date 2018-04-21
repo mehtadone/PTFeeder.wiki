@@ -1,3 +1,5 @@
+**THIS WIKI IS OBSOLETE AND ANYONE USING PT FEEDER 1.5 OR ABOVE, PLEASE SEE [THE NEW DOCS](https://wiki.ptfeeder.co/)**
+
 This is one of two basic configuration files for PTF. It contains some basic information:
 
 
