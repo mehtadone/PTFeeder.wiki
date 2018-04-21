@@ -1,17 +1,9 @@
-### General
-* [Home](https://github.com/mehtadone/PTFeeder/wiki)
-* [How to buy](https://github.com/mehtadone/PTFeeder/wiki/How-to-buy-PT-Feeder)
-* __[Newcomer Checklist](https://github.com/mehtadone/PTFeeder/wiki/Newcomer-Checklist)__
-* [How PT-Feeder works](https://github.com/mehtadone/PTFeeder/wiki/How-PT-Feeder-works)
-* [Videos](https://github.com/mehtadone/PTFeeder/wiki/Videos)
-
 ### Installation
 * [License Activation](https://github.com/mehtadone/PTFeeder/wiki/License-Registration-and-Activation)
 * [Installation Guides](https://github.com/mehtadone/PTFeeder/wiki/Installation)
   - [Windows Installation](https://github.com/mehtadone/PTFeeder/wiki/Install-PT-Feeder-on-Windows)
   - [Linux Installation](https://github.com/mehtadone/PTFeeder/wiki/Install-PT-Feeder-on-Linux)
   - [macOS Installation](https://github.com/mehtadone/PTFeeder/wiki/Install-PT-Feeder-on-macOS)
-* [Update PTF to new version](https://github.com/mehtadone/PTFeeder/wiki/Updating-PT-Feeder)
 
 ### Problem Solving
 * [Common Errors](https://github.com/mehtadone/PTFeeder/wiki/Common-errors)
