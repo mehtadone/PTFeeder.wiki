@@ -1,3 +1,5 @@
+**THIS WIKI IS OBSOLETE AND ANYONE USING PT FEEDER 1.5 OR ABOVE, PLEASE SEE [THE NEW DOCS](https://wiki.ptfeeder.co/)**
+
 ### Offset Calculation from to version v1.3.3 and above
 
 **Moving from version 1.3.2 or older to 1.3.3 and above**
