@@ -1,3 +1,5 @@
+**THIS WIKI IS OBSOLETE AND ANYONE USING PT FEEDER 1.5 OR ABOVE, PLEASE SEE [THE NEW DOCS](https://wiki.ptfeeder.co/)**
+
 Here's a list of frequently appearing errors and some explanation and help added to it.
 
 #### 1. Anything that says "Bad Json"
