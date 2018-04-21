@@ -1,3 +1,5 @@
+**THIS WIKI IS OBSOLETE AND ANYONE USING PT FEEDER 1.5 OR ABOVE, PLEASE SEE [THE NEW DOCS](https://wiki.ptfeeder.co/)**
+
 The appsettings.json file is the second file of PTF configuration. It contains all your important tuning values that you wish to act it upon. Be sure to set this all right to your likings.
 
 
