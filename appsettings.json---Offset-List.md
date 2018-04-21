@@ -1,3 +1,6 @@
+**THIS WIKI IS OBSOLETE AND ANYONE USING PT FEEDER 1.5 OR ABOVE, PLEASE SEE [THE NEW DOCS](https://wiki.ptfeeder.co/)**
+
+
 Each of the following offsets are optional. They can be added to any grouping or market condition and are applied as per this page. For full details on what the Profit Trailer property does, [see here](https://wiki.profittrailer.io/doku.php/pairs.properties)
 
 ## Pair Specific Offsets. 
