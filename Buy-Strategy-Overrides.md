@@ -1,3 +1,6 @@
+**THIS WIKI IS OBSOLETE AND ANYONE USING PT FEEDER 1.5 OR ABOVE, PLEASE SEE [THE NEW DOCS](https://wiki.ptfeeder.co/)**
+
+
 As of version **1.4.0**, the Buy Strategy can be overridden in any grouping. This means you can do things like change buy strategies: 
 
 * For each market condition
